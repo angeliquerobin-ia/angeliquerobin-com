@@ -34,7 +34,6 @@
 <meta name="twitter:image" content="https://www.angeliquerobin.com/assets/og-cleobule-academie.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon-lotus.png?v=20261007">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261007">
-<script src="./support.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,181 +49,191 @@
   },
   "offers": {
     "@type": "Offer",
-    "price": "690",
+    "price": "990",
     "priceCurrency": "EUR",
     "url": "https://www.angeliquerobin.com/cleobule-academie",
-    "description": "Version bêta"
+    "description": "Prix de lancement, au lieu de 1 490 €. Prochaine session le mardi 19 janvier 2027."
   }
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,800&family=Gloria+Hallelujah&family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Page Cléobule Académie : design system Cobalt, le même que audit.angeliquerobin.com. */
+:root{
+  --cobalt:#2447A0; --beurre:#FBF1BC; --lilas:#C39BD3; --chocolat:#33241A; --lin:#F7F2EA;
+  --trait:rgba(51,36,26,.18); --doux:rgba(51,36,26,.72);
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --hand:"Gloria Hallelujah","Comic Sans MS",cursive;
+  --sans:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--lin);color:var(--chocolat);font-family:var(--sans);font-size:16px;line-height:1.7;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.etroit{max-width:720px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;margin:0;text-wrap:balance;line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,5.4vw,3.5rem);color:var(--beurre)}
+h2{font-size:clamp(1.7rem,3.6vw,2.25rem);color:var(--chocolat)}
+h2 em{color:var(--cobalt);font-style:italic}
+h1 em{font-style:italic}
+p{margin:0 0 18px}
+.eyebrow{font-family:var(--hand);font-size:1.25rem;line-height:1.3;color:var(--cobalt);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:1rem;font-weight:500;border-radius:999px;padding:14px 30px;text-decoration:none;border:2px solid var(--lilas);background:var(--lilas);color:var(--chocolat);transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:var(--cobalt);border-color:var(--cobalt);color:var(--beurre)}
+.fort .btn{background:var(--beurre);border-color:var(--beurre)}
+.fort .btn:hover{background:var(--lilas);border-color:var(--lilas);color:var(--chocolat)}
+.btn:focus-visible{outline:2px solid var(--cobalt);outline-offset:3px}
+.aster{position:absolute;pointer-events:none}
+
+/* En-tête */
+.entete{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:2px solid var(--trait)}
+.entete .nom{font-family:var(--display);font-weight:800;font-size:1.15rem;text-decoration:none}
+.entete .nom em{color:var(--cobalt);font-style:normal}
+.entete .retour{font-size:.92rem;color:var(--doux);text-decoration:none;border-bottom:1px solid var(--trait)}
+.entete .retour:hover{color:var(--cobalt);border-color:var(--cobalt)}
+
+/* Haut de page */
+.carte{position:relative;border-radius:4px;padding:clamp(28px,6vw,64px);overflow:hidden}
+.fort{background:var(--cobalt);color:var(--lin)}
+.fort .eyebrow{color:var(--lilas);font-size:1.5rem}
+.fort p{color:var(--lin)}
+.haut{margin:40px 0 72px}
+.haut .logo{display:block;width:120px;height:auto;margin:0 0 24px;background:var(--lin);border-radius:4px;padding:6px}
+.haut h1{max-width:46rem;margin-bottom:28px}
+.haut p{max-width:40rem}
+.haut .cta{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.haut .note{font-family:var(--hand);color:var(--beurre);font-size:1.05rem}
+
+/* Intro */
+.intro{margin:0 auto 88px;text-align:center}
+.intro .fin{font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1.35;color:var(--chocolat);margin-top:8px}
+.intro .fin em{color:var(--cobalt)}
+
+/* Programme */
+.programme{margin-bottom:88px}
+.programme .titre{text-align:center;margin:0 auto 44px;max-width:40rem}
+.piliers{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pilier{background:#fff;border:2px solid var(--chocolat);border-radius:4px;padding:32px 30px}
+.pilier:nth-child(2),.pilier:nth-child(3){background:var(--lilas);border-color:var(--lilas)}
+.pilier:nth-child(2) p,.pilier:nth-child(3) p{color:var(--chocolat)}
+.pilier.large{grid-column:1/-1}
+.pilier .num{font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:1;color:var(--cobalt);margin-bottom:14px}
+.pilier h3{font-size:1.4rem;color:var(--chocolat);margin-bottom:10px}
+.pilier p{margin:0;font-size:.98rem}
+@media (max-width:720px){.piliers{grid-template-columns:1fr}}
+
+/* Pourquoi */
+.pourquoi{background:var(--beurre);border:2px solid var(--cobalt);border-radius:4px;padding:clamp(28px,6vw,56px);margin-bottom:88px}
+.pourquoi strong{color:var(--cobalt);font-weight:600}
+.pourquoi p:last-child{margin-bottom:0}
+
+/* Prix */
+.prix{border-top:2px solid var(--cobalt);margin-top:28px;padding-top:28px;text-align:center}
+.prix .date{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.2;color:var(--chocolat);margin-bottom:10px}
+.prix .date em{color:var(--cobalt)}
+.prix .montant{font-family:var(--display);font-weight:800;margin:18px 0 0;line-height:1}
+.prix .montant s{font-size:1.6rem;color:var(--doux);text-decoration-thickness:2px;margin-right:12px}
+.prix .montant span{font-size:3.4rem;color:var(--cobalt)}
+.prix .lancement{font-family:var(--hand);font-size:1.15rem;color:var(--cobalt);margin:8px 0 0}
+
+/* Audit */
+.audit{margin-bottom:72px}
+.audit h2{color:var(--beurre);margin-bottom:22px}
+.etapes{display:grid;gap:12px;margin:0 0 28px;padding:0;list-style:none}
+.etapes li{display:flex;gap:14px;align-items:baseline}
+.etapes b{font-family:var(--display);font-weight:800;font-size:1.6rem;color:var(--beurre);line-height:1;min-width:1.2em}
+.secret{display:flex;gap:12px;align-items:flex-start;background:var(--beurre);color:var(--chocolat);border-radius:4px;padding:14px 16px;font-size:.92rem;margin-bottom:30px;max-width:40rem}
+.secret svg{flex:none;margin-top:3px}
+
+/* Pied de page */
+.pied{border-top:2px solid var(--trait);padding:28px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem;color:var(--doux)}
+.pied nav{display:flex;gap:18px;flex-wrap:wrap}
+.pied a{text-decoration:none}
+.pied a:hover{color:var(--cobalt)}
+.sign{font-family:var(--hand);font-size:1.1rem;color:var(--cobalt)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-<x-dc>
-<helmet>
-  <link rel="stylesheet" href="_ds/une-vie-plus-grande-design-system-55308bf9-9a1f-4dd5-ae4e-b82edcf37e06/tokens/fonts.css">
-  <link rel="stylesheet" href="_ds/une-vie-plus-grande-design-system-55308bf9-9a1f-4dd5-ae4e-b82edcf37e06/tokens/colors.css">
-  <link rel="stylesheet" href="_ds/une-vie-plus-grande-design-system-55308bf9-9a1f-4dd5-ae4e-b82edcf37e06/tokens/typography.css">
-  <link rel="stylesheet" href="_ds/une-vie-plus-grande-design-system-55308bf9-9a1f-4dd5-ae4e-b82edcf37e06/tokens/spacing.css">
-  <link rel="stylesheet" href="_ds/une-vie-plus-grande-design-system-55308bf9-9a1f-4dd5-ae4e-b82edcf37e06/styles.css">
-  <link rel="stylesheet" href="responsive.css?v=20260926">
-  <link rel="stylesheet" href="charte.css?v=20261027a">
-  <style>
-    body { margin: 0; background: var(--creme); color: var(--vert-nuit); font-family: var(--font-corps);  -webkit-font-smoothing: antialiased; }
-    a { color: inherit; text-decoration: none; } a:hover { opacity: 0.75; }
-    * { box-sizing: border-box; }
-    .kicker { font-family: var(--font-corps); font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; }
-    .lead { font-family: var(--font-titre); font-weight: 400; line-height: 1.14; letter-spacing: -0.01em; }
-    .body { font-family: var(--font-corps); font-size: 17px; line-height: 1.8; letter-spacing: 0.01em; }
-    .navlink { transition: opacity .25s ease; } .navlink:hover { opacity: 0.55; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-corps); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; padding: 16px 30px; transition: opacity .25s ease; cursor: pointer; } .btn:hover { opacity: 0.82; }
-    .has-dd { position: relative; padding: 6px 0; }
-    .dd-menu { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); background: var(--creme); border: 1px solid var(--sauge); padding: 8px 0; min-width: 210px; display: none; flex-direction: column; z-index: 60; }
-    .has-dd:hover .dd-menu { display: flex; }
-    .dd-menu a { padding: 11px 24px; font-size: 14px; letter-spacing: 0.08em; white-space: nowrap; color: var(--ink); }
-    .dd-menu a:hover { opacity: 0.5; }
-    #newsletter-email::placeholder { color: rgba(255,255,255,0.6); }
-    .pilier { padding: 40px 36px; background: var(--aura); }
-    .pilier .num { font-family: var(--font-titre); font-style: italic; font-size: 36px; color: var(--jaune); line-height: 1; margin-bottom: 18px; }
-    .pilier h3 { font-family: var(--font-titre); font-weight: 600; font-size: 26px; margin: 0 0 14px; color: var(--jaune); }
-    .pilier p { font-family: var(--font-corps); font-size: 15px; line-height: 1.7; margin: 0; color: var(--vert-nuit); }
-    .piliers-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1000px; margin: 0 auto; }
-    @media (max-width: 720px) { .piliers-grid { grid-template-columns: 1fr; } }
-    .field { display: flex; flex-direction: column; gap: 8px; }
-    .field label { font-family: var(--font-corps); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--vert-profond); }
-    .field input { font-family: var(--font-corps); font-size: 16px; padding: 14px 4px; background: transparent; border: none; border-bottom: 2px solid var(--vert-nuit); color: var(--ink); border-radius: 0; outline: none; transition: border-color .2s ease; }
-    .field input:focus { border-color: var(--vert-profond); }
-    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-    @media (max-width: 640px) { .row-2 { grid-template-columns: 1fr; } }
-  </style>
-</helmet>
+<div class="wrap">
 
-<div>
-  <header style="position: sticky; top: 0; z-index: 50; background: rgba(240,236,226,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--sauge);">
-    <nav style="max-width: 1240px; margin: 0 auto; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; gap: 32px;">
-      <a href="/" style="flex: 0 0 auto;"><img src="assets/logo-angelique-2026i.webp" alt="Angélique Robin Coaching" style="height: 108px; width: auto; display: block;"></a>
-      <div style="display: flex; align-items: center; gap: 26px; flex-wrap: wrap; justify-content: flex-end;">
-        <a class="navlink" href="/qui-suis-je" style="font-size: 14px; letter-spacing: 0.08em;">Qui suis-je&#8202;?</a>
-        <div class="has-dd">
-          <a class="navlink" href="#" style="font-size: 14px; letter-spacing: 0.08em;">Coaching</a>
-          <div class="dd-menu"><a href="/lotus-coaching-personnel">Lotus Éclosion</a><a href="/lotus-traversee">Lotus Traversée</a><a href="/coaching-impact">Coaching d'impact</a></div>
-        </div>
-        <div class="has-dd">
-          <a class="navlink" href="#" style="font-size: 14px; letter-spacing: 0.08em;">Cléobule</a>
-          <div class="dd-menu"><a href="/cleobule-academie">Cléobule Académie</a><a href="/cleobule">L'application Cléobule</a></div>
-        </div>
-        <a class="navlink" href="/temoignages" style="font-size: 14px; letter-spacing: 0.08em;">Témoignages</a>
-        <div class="has-dd">
-          <a class="navlink" href="#" style="font-size: 14px; letter-spacing: 0.08em;">Podcast</a>
-          <div class="dd-menu"><a href="/podcast">Une vie plus grande</a><a href="/ateliers">Ateliers Une vie plus grande</a></div>
-        </div>
-        <a class="navlink" href="/blog" style="font-size: 14px; letter-spacing: 0.08em;">Blog</a>
-        <a class="navlink" href="/contact" style="font-size: 14px; letter-spacing: 0.08em;">Contact</a>
-      </div>
-    </nav>
+  <header class="entete">
+    <a class="nom" href="/">Angélique Robin <em>·</em> Cléobule Académie</a>
+    <a class="retour" href="/">Retour au site</a>
   </header>
 
-  <section style="max-width: 960px; margin: 0 auto; padding: 96px 40px 40px; text-align: center;">
-    <div class="kicker label" style=" margin-bottom: 30px;">Cléobule Académie &middot; bêta</div>
-    <h1 class="lead" style="font-size: clamp(28px, 3vw, 42px); margin: 0 0 32px; color: var(--ink);">Tu as créé ton business pour être libre, <em>pas pour t’enfermer des heures derrière ton ordinateur.</em></h1>
-  </section>
-
-  <section style="max-width: 920px; margin: 0 auto; padding: 40px 40px 96px; text-align: center;">
-    <p class="body" style="color: var(--vert-profond); margin: 0 0 22px;">Cléobule Académie est une formation pour les coachs, thérapeutes et praticien·nes qui veulent arrêter de bricoler avec l’IA et construire un vrai système au service de leur business.</p>
-    <p class="body" style="color: var(--vert-profond); margin: 0 0 22px;">Ce n’est pas une IA générique à qui il faut tout réexpliquer à chaque fois, ni une collection de prompts à copier-coller. C’est un système organisé à installer chez soi, et qui s’adapte aux besoins de chaque apprenant.</p>
-    <p class="body" style="color: var(--vert-profond); margin: 0;">Avec Cléobule Académie, tu viens construire l’environnement dans lequel ton IA peut vraiment travailler avec toi.</p>
-  </section>
-
-  <section style="max-width: 1240px; margin: 0 auto; padding: 0 40px 112px;">
-    <div style="text-align: center; max-width: 40rem; margin: 0 auto 60px;">
-      <div class="kicker label" style=" margin-bottom: 24px;">Le programme</div>
-      <h2 class="lead" style="font-size: clamp(28px, 2.8vw, 38px); margin: 0; color: var(--ink);"><em>Ton système</em>, pièce par pièce</h2>
+  <section class="carte fort haut">
+    <svg class="aster" style="top:22px;right:24px" width="52" height="52" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#FBF1BC" stroke-width="4.5" stroke-linecap="round"><path d="M20 4v32"/><path d="M6 12l28 16"/><path d="M6 28l28-16"/></g></svg>
+    <svg class="aster" style="bottom:26px;right:80px" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#C39BD3" stroke-width="5" stroke-linecap="round"><path d="M20 4v32"/><path d="M6 12l28 16"/><path d="M6 28l28-16"/></g></svg>
+    <img class="logo" src="/assets/logo-cleobule-academie.svg" alt="Logo Cléobule Académie">
+    <p class="eyebrow">formation IA · prochaine session le mardi 19 janvier</p>
+    <h1>Tu as créé ton business pour être libre, <em>pas pour t’enfermer des heures derrière ton ordinateur.</em></h1>
+    <p>Cléobule Académie est une formation pour les coachs, thérapeutes et praticiennes qui veulent arrêter de bricoler avec l’IA et construire un vrai système au service de leur business.</p>
+    <div class="cta">
+      <a class="btn" href="https://audit.angeliquerobin.com/">Faire mon audit offert</a>
+      <span class="note">15 minutes, sans engagement</span>
     </div>
-    <div class="piliers-grid">
+  </section>
+
+  <section class="intro etroit">
+    <p>Ce n’est pas une IA générique à qui il faut tout réexpliquer à chaque fois, ni une collection de prompts à copier-coller. C’est un système organisé à installer chez soi, et qui s’adapte aux besoins de chaque apprenant.</p>
+    <p class="fin">Avec Cléobule Académie, tu viens construire l’environnement dans lequel <em>ton IA peut vraiment travailler avec toi.</em></p>
+  </section>
+
+  <section class="programme">
+    <div class="titre">
+      <p class="eyebrow">le programme</p>
+      <h2>Ce que tu vas <em>construire</em></h2>
+    </div>
+    <div class="piliers">
       <div class="pilier"><div class="num">01</div><h3>Ton second cerveau</h3><p>Pour rassembler tes idées, tes lectures, tes inspirations, la carte d’identité de ton entreprise, et toutes les infos qui font que ton IA te connaît par cœur.</p></div>
       <div class="pilier"><div class="num">02</div><h3>Tes agents et tes automatisations</h3><p>Quelques agents vraiment utiles à ton activité et construits ensemble, selon tes besoins. Pour gagner du temps sur l’administratif, le suivi client et toutes les tâches répétitives.</p></div>
       <div class="pilier"><div class="num">03</div><h3>Ton système de communication sur-mesure</h3><p>Un système de base à installer, qui s’adapte à comment tu communiques, et qui transforme ton savoir en contenus clairs, pour te faire connaître sans t’épuiser.</p></div>
-      <div class="pilier"><div class="num">04</div><h3>L’application Cléobule à installer sur ton serveur</h3><p>Cléobule te permet d’accueillir tes consultants en Visio, de traiter le transcript avec l’IA et de faciliter le suivi et la préparation de tes séances.</p></div>
-      <div class="pilier" style="grid-column: 1 / -1;"><div class="num">05</div><h3>Ton site web ou des landing pages</h3><p>Tout ce que tu rêves de faire au niveau marketing, je t’apprends à le faire avec l’IA.</p></div>
+      <div class="pilier"><div class="num">04</div><h3>L’application Cléobule à installer sur ton serveur</h3><p>Cléobule te permet d’accueillir tes consultants en visio, de traiter le transcript avec l’IA et de faciliter le suivi et la préparation de tes séances.</p></div>
+      <div class="pilier large"><div class="num">05</div><h3>Ton site web ou des landing pages</h3><p>Tout ce que tu rêves de faire au niveau marketing, je t’apprends à le faire avec l’IA.</p></div>
     </div>
   </section>
 
-  <section class="fond-sauge" style="margin-bottom: 112px;">
-    <div>
-      <div style="max-width: 900px; margin: 0 auto; padding: 112px 40px; text-align: center;">
-        <p class="body" style="color: var(--blanc); margin: 0 0 22px;">J’ai passé des mois à tester des outils, à créer des agents, à construire des automatisations et à vérifier ce qui fonctionnait vraiment ensemble. J’ai gardé les solutions les plus simples et les plus fiables. Tu ne repars pas avec une liste d’outils à tester. <strong>Tu repars avec un système.</strong></p>
-        <p class="body" style="color: var(--blanc); margin: 0 0 22px;">La première promo réunira six personnes au maximum, pendant deux mois. Avant de la lancer, je vais <strong>écouter les besoins</strong> des personnes intéressées, afin de construire un accompagnement vraiment utile, concret et adapté à ton quotidien. Elle sera proposée <strong>à 690&nbsp;€ en version bêta</strong>, en échange de retours sincères pour améliorer le programme.</p>
-        <p class="body" style="color: var(--blanc); margin: 0;">Si le projet te parle, réserve un échange de 20 minutes&nbsp;: tu me racontes ton quotidien et tes besoins, et tu seras parmi les premières personnes informées des détails, des dates et des conditions de la bêta.</p>
-      </div>
+  <section class="pourquoi etroit">
+    <p class="eyebrow">pourquoi avec moi</p>
+    <p>J’ai passé des mois à tester des outils, à créer des agents, à construire des automatisations et à vérifier ce qui fonctionnait vraiment ensemble. J’ai gardé les solutions les plus simples et les plus fiables. Tu ne repars pas avec une liste d’outils à tester. <strong>Tu repars avec un système.</strong></p>
+    <div class="prix">
+      <p class="eyebrow">prochaine session</p>
+      <p class="date">Ouverture le <em>mardi 19 janvier</em></p>
+      <p>Six personnes au maximum, en petit groupe, pendant deux mois.</p>
+      <p class="montant"><s>1&nbsp;490&nbsp;€</s> <span>990&nbsp;€</span></p>
+      <p class="lancement">prix de lancement</p>
     </div>
   </section>
 
-  <section id="contact" style="max-width: 1080px; margin: 0 auto; padding: 40px 40px 120px;">
-    <div style="text-align: center; max-width: 40rem; margin: 0 auto 48px;">
-      <div class="kicker label" style=" margin-bottom: 24px;">Parlons de tes besoins</div>
-      <h2 class="lead" style="font-size: clamp(28px, 2.8vw, 38px); margin: 0; color: var(--ink);">Prends rendez-vous <em>ici</em></h2>
-    </div>
-    <div id="my-cal-inline-colette" style="width: 100%; min-height: 720px; overflow: auto; background: var(--creme); border: 1px solid var(--sauge);"></div>
-    <script type="text/javascript">
-      (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ar); p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-      Cal("init", "ton-organisation-ia-20mn", {origin:"https://app.cal.com"});
-      Cal.ns["ton-organisation-ia-20mn"]("inline", { elementOrSelector:"#my-cal-inline-colette", config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"}, calLink: "angelique-robin/ton-organisation-ia-20mn" });
-      Cal.ns["ton-organisation-ia-20mn"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-    </script>
+  <section id="audit" class="carte fort audit">
+    <svg class="aster" style="top:22px;right:24px" width="46" height="46" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#FBF1BC" stroke-width="4.5" stroke-linecap="round"><path d="M20 4v32"/><path d="M6 12l28 16"/><path d="M6 28l28-16"/></g></svg>
+    <p class="eyebrow">pour commencer</p>
+    <h2>Ton audit <em style="color:var(--beurre)">Temps</em> &amp; Système, offert</h2>
+    <p style="max-width:40rem">Sais-tu qu’il est possible de récupérer plus de 10&nbsp;h chaque semaine, grâce à une analyse de tes tâches récurrentes et en les automatisant avec l’IA&nbsp;? Pour y arriver, il faut d’abord savoir où ce temps s’échappe aujourd’hui.</p>
+    <ul class="etapes">
+      <li><b>1</b><span>Tu réserves ton rendez-vous de 15 minutes, puis tu réponds à un court questionnaire (13 questions, 8 minutes).</span></li>
+      <li><b>2</b><span>Je te donne mon analyse pendant notre rendez-vous, et tu sais si Cléobule Académie est faite pour toi.</span></li>
+    </ul>
+    <div class="secret"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Tes réponses sont confidentielles&nbsp;: elles servent uniquement à préparer ton audit et ne sont jamais partagées.</span></div>
+    <a class="btn" href="https://audit.angeliquerobin.com/">Faire mon audit offert</a>
   </section>
 
-  <footer class="fond-vert">
-    <div style="max-width: 1240px; margin: 0 auto; padding: 80px 40px 40px;">
-      <div style="display: grid; grid-template-columns: 1.15fr 0.8fr 0.8fr 1fr; align-items: start; gap: 48px; padding-bottom: 56px; border-bottom: 2px solid var(--sauge);">
-        <div style="display: flex; flex-direction: column; align-items: center; width: fit-content;">
-          <img src="assets/logo-angelique-footer-v2.webp" alt="Angélique Robin Coaching" style="width: 150px; max-width: 100%; height: auto; display: block; margin: 0 0 20px;">
-          <p class="body" style="color: var(--blanc); max-width: 15rem; text-align: center; margin: 0;">Change ton monde intérieur pour transformer ta vie.</p>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <div class="kicker" style="color: var(--aura); margin-bottom: 6px;">Mes offres</div>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/lotus-coaching-personnel">Lotus Éclosion</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/lotus-traversee">Lotus Traversée</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/coaching-impact">Coaching d'impact</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/ateliers">Ateliers Une vie plus grande</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/cleobule-academie">Cléobule Académie</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/cleobule">Cléobule</a>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <div class="kicker" style="color: var(--aura); margin-bottom: 6px;">Aller plus loin</div>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/qui-suis-je">Qui suis-je&#8202;?</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/temoignages">Témoignages</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/lotus-coaching-personnel#reservation">Diagnostic clarté</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/podcast">Podcast</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/blog">Blog</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/quatre-saisons">Quiz</a>
-          <a class="navlink body" style="font-size: 15px; color: var(--blanc);" href="/contact">Contact</a>
-        </div>
-        <div style="display: flex; flex-direction: column; gap: 14px;">
-          <div class="kicker" style="color: var(--aura); margin-bottom: 6px;">Le Café du Dimanche</div>
-          <p class="body" style="font-size: 14px; color: var(--blanc); margin: 0;">Chaque dimanche, une réflexion pour cheminer.</p>
-          <form id="newsletter-form" style="display: flex; gap: 8px;">
-            <input id="newsletter-email" name="email" type="email" required placeholder="Ton e-mail" style="flex: 1; min-width: 0; font-family: var(--font-corps); font-size: 14px; padding: 10px 12px; background: transparent; border: none; border-bottom: 2px solid var(--blanc); color: var(--blanc); border-radius: 0; outline: none;">
-            <button type="submit" class="btn btn--clair" style="min-height: 0; padding: 10px 16px; font-size: 12px; cursor: pointer; flex: 0 0 auto;">OK</button>
-          </form>
-          <p id="newsletter-success" class="body" style="display: none; font-size: 13px; color: var(--blanc); margin: 0;">Merci, c'est fait&nbsp;!</p>
-          <p id="newsletter-error" class="body" style="display: none; font-size: 13px; color: var(--jaune); margin: 0;"></p>
-        </div>
-      </div>
-      <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 30px; flex-wrap: wrap; gap: 16px;">
-        <p class="body" style="font-size: 13px; color: var(--blanc); margin: 0;">© 2026 Angélique Robin &middot; une vie plus grande &middot; Dernière mise à jour : octobre 2026</p>
-        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-          <a class="navlink body" href="/mentions-legales" style="font-size: 13px; color: var(--blanc);">Mentions légales</a>
-          <a class="navlink body" href="/cgv" style="font-size: 13px; color: var(--blanc);">CGV</a>
-          <a class="navlink body" href="/cgu" style="font-size: 13px; color: var(--blanc);">CGU</a>
-        </div>
-      </div>
-    </div>
+  <footer class="pied">
+    <span class="sign">Angélique Robin</span>
+    <nav>
+      <a href="/">Accueil</a>
+      <a href="/contact">Contact</a>
+      <a href="/mentions-legales">Mentions légales</a>
+      <a href="/cgv">CGV</a>
+      <a href="/cgu">CGU</a>
+    </nav>
+    <span>© 2026 Angélique Robin</span>
   </footer>
+
 </div>
-</x-dc>
-<script type="text/x-dc" data-dc-script data-props='{}'>
-class Component extends DCLogic { renderVals() { return {}; } }
-</script>
-<script src="mobile-nav.js?v=2"></script>
-<script src="lumail-forms.js"></script>
 </body>
 </html>

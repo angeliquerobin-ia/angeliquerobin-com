@@ -18,15 +18,8 @@
 - **Format** : 8 séances individuelles d'1 heure en visio, une par semaine, sur 8 semaines
 - **Prix** : 660 € (ou 2 × 335 €)
 - **Inclus** : espace personnel (résumés de séances, replays, notes), suivi entre les séances sur la plateforme
-- **Pour qui** : entrepreneur·es conscient·es et salarié·es qui veulent faire éclore un projet qui a du sens
+- **Pour qui** : salariées qui veulent mieux se connaître, retrouver plus de liberté et faire éclore un projet aligné avec qui elles sont vraiment, souvent un projet d'entreprise
 - **Méthode en 4 temps** : introspection, vision, déblocage, stratégie
-
-### Lotus Traversée — Accompagnement individuel · 660 €
-- **URL** : https://www.angeliquerobin.com/lotus-traversee
-- **Format** : 8 séances d'1 heure en visio, une par semaine, sur 2 mois, avec un suivi entre les séances
-- **Prix** : 660 € (ou 2 × 335 €)
-- **Pour qui** : entrepreneur·es conscient·es qui traversent une crise existentielle ou une perte de sens, dans leur vie ou leur activité
-- **Ce n'est pas** : un accompagnement pour une détresse profonde ou une dépression (orientation vers un·e professionnel·le de santé)
 
 ### Coaching d'impact — Séance unique · 90 €
 - **URL** : https://www.angeliquerobin.com/coaching-impact
@@ -52,7 +45,8 @@
 - **URL** : https://www.angeliquerobin.com/cleobule-academie
 - **Format** : en petit groupe, pendant deux mois
 - **Contenu** : second cerveau, agents et automatisations, système de communication sur mesure, l'application Cléobule, site web ou landing pages avec l'IA
-- **Statut** : version bêta à 690 €
+- **Tarif** : prix de lancement 990 € au lieu de 1 490 €
+- **Prochaine session** : ouverture le mardi 19 janvier 2027
 
 ### Cléobule — L'application des coachs
 - **URL** : https://www.angeliquerobin.com/cleobule
