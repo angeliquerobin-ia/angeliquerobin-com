@@ -197,13 +197,26 @@
 <style>
   .histoire { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: center; }
   .histoire img { width: 100%; height: auto; display: block; }
-  .versions { align-items: stretch; }
-  .versions .demo-carte { display: flex; flex-direction: column; }
-  .versions .demo-carte p { margin: 0 0 16px !important; }
-  .versions .demo-carte .pour { margin-top: auto !important; padding-top: 18px; border-top: 1px solid var(--sauge); }
-  .versions .demo-carte .btn { margin-top: 8px; padding: 14px 18px !important; }
-  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; text-align: left; }
-  @media (max-width: 820px) { .histoire, .duo { grid-template-columns: 1fr; gap: 32px; } .histoire img { max-width: 340px; margin: 0 auto; } }
+  .versions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .version { display: flex; flex-direction: column; background: var(--creme); border-radius: 6px; overflow: hidden; }
+  .version .tete { padding: 36px 30px 30px; background: var(--fond); }
+  .version--une { --fond: var(--vert-profond); --encre: var(--jaune); }
+  .version--deux { --fond: var(--aura); --encre: var(--vert-nuit); }
+  .version--trois { --fond: var(--jaune); --encre: var(--vert-nuit); }
+  .fond-sauge .version .tete h3 { font-family: var(--titre); font-style: italic; font-weight: 500; font-size: 34px; line-height: 1.15; margin: 0 0 12px; color: var(--encre) !important; }
+  .fond-sauge .version .tete p { margin: 0; line-height: 1.6; color: var(--encre) !important; }
+  .version .corps { padding: 30px; display: flex; flex-direction: column; flex: 1; }
+  .version ul { list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 14px; }
+  .fond-sauge .version li { position: relative; padding-left: 30px; font-size: 16px; line-height: 1.6; color: var(--vert-nuit) !important; }
+  .fond-sauge .version li::before { content: ""; position: absolute; left: 0; top: 9px; width: 14px; height: 6px; border-left: 2px solid var(--vert-profond); border-bottom: 2px solid var(--vert-profond); transform: rotate(-45deg); }
+  .fond-sauge .version .pour { margin: auto 0 0; font-family: var(--titre); font-style: italic; font-size: 19px; line-height: 1.45; color: var(--vert-profond) !important; }
+  @media (max-width: 960px) {
+    .versions { grid-template-columns: 1fr; }
+    .version { flex-direction: row; }
+    .version .tete { flex: 0 0 38%; display: flex; flex-direction: column; justify-content: center; }
+  }
+  @media (max-width: 600px) { .version { flex-direction: column; } .version .tete { flex: none; padding: 28px 26px 24px; } .version .corps { flex: none; padding: 26px 26px 30px; } }
+  @media (max-width: 820px) { .histoire { grid-template-columns: 1fr; gap: 32px; } .histoire img { max-width: 340px; margin: 0 auto; } }
 </style>
 <section class="hero-bota">
   <div class="cadre hero-duo" style="background: none; padding-left: 0; padding-right: 0; min-height: 0;">
@@ -377,15 +390,35 @@
     <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
       <h2 class="lead h2v" style="margin-bottom: 0;">Trois façons d’avoir <em>ta Cléobule</em></h2>
     </div>
-    <div class="demo-grid demo-grid--trois versions">
-      <div class="demo-carte"><h3>Telle quelle</h3><p class="body"><strong>L’application Cléobule, prête à l’emploi.</strong></p><p class="body">Tu l’achètes une fois et tu y as accès à vie, sans abonnement Cléobule.</p><p class="body">Je peux l’installer pour toi sur ton serveur, en option.</p><p class="body pour">Pour toi si tu veux commencer vite et simplement.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
-      <div class="demo-carte"><h3>À ton image</h3><p class="body"><strong>Ta Cléobule en marque blanche.</strong></p><p class="body">Ton nom, tes couleurs, tes typographies, toute ton identité. Tes clients se sentent chez toi, du premier appel au dernier compte rendu.</p><p class="body">L’installation sur ton serveur est comprise.</p><p class="body pour">Pour toi si ton image compte autant que ton suivi.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
-      <div class="demo-carte"><h3>Sur mesure</h3><p class="body"><strong>Ta Cléobule, avec ce qu’il te manque.</strong></p><p class="body">On définit ensemble les fonctionnalités à ajouter pour ta pratique, et je te fais un devis selon tes besoins.</p><p class="body">L’installation sur ton serveur est comprise.</p><p class="body pour">Pour toi si ta façon de travailler demande un outil à part.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
+    <div class="versions">
+      <div class="version version--une">
+        <div class="tete"><h3>Telle quelle</h3><p class="body">L’application Cléobule, prête à l’emploi.</p></div>
+        <div class="corps">
+          <ul class="body"><li>Tu l’achètes une fois</li><li>Accès à vie, sans abonnement Cléobule</li><li>Installation par mes soins, en option</li></ul>
+          <p class="pour">Pour commencer vite et simplement.</p>
+        </div>
+      </div>
+      <div class="version version--deux">
+        <div class="tete"><h3>À ton image</h3><p class="body">Ta Cléobule en marque blanche.</p></div>
+        <div class="corps">
+          <ul class="body"><li>Ton nom, tes couleurs, tes typographies</li><li>Tes clients se sentent chez toi</li><li>Installation comprise</li></ul>
+          <p class="pour">Pour toi si ton image compte autant que ton suivi.</p>
+        </div>
+      </div>
+      <div class="version version--trois">
+        <div class="tete"><h3>Sur mesure</h3><p class="body">Ta Cléobule, avec ce qu’il te manque.</p></div>
+        <div class="corps">
+          <ul class="body"><li>Des fonctionnalités ajoutées pour ta pratique</li><li>Un devis selon tes besoins</li><li>Installation comprise</li></ul>
+          <p class="pour">Pour toi si ta façon de travailler demande un outil à part.</p>
+        </div>
+      </div>
     </div>
-    <div class="duo" style="margin-top: 24px;">
-      <div class="demo-carte"><h3>Des mises à jour automatiques</h3><p class="body">Avec les trois versions. Je mets en place une automatisation qui s’en charge pour toi.</p></div>
-      <div class="demo-carte"><h3>Un support client pendant 6 mois</h3><p class="body">Avec les trois versions, par e-mail. Tu as une question, tu m’écris.</p></div>
+    <h3 class="lead" style="font-size: 26px; margin: 72px 0 36px; text-align: center;">Dans les trois versions</h3>
+    <div class="benef-grid">
+      <div class="benef"><h3>Des mises à jour automatiques</h3><p class="body">Je mets en place une automatisation qui s’en charge pour toi.</p></div>
+      <div class="benef"><h3>Un support client pendant 6 mois</h3><p class="body">Par e-mail. Tu as une question, tu m’écris.</p></div>
     </div>
+    <div style="text-align: center; margin-top: 64px;"><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
   </div>
 </section>
 
