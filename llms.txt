@@ -51,8 +51,9 @@
 ### Cléobule — L'application des coachs
 - **URL** : https://www.angeliquerobin.com/cleobule
 - **Ce que c'est** : l'application de visio pour accueillir ses client·es et alléger le suivi des séances, grâce à une IA intégrée, installée sur son propre serveur, en tenant compte du RGPD
-- **Statut** : bientôt disponible, échange de 20 minutes pour en parler
-- **Tarif** : version bêta à 490 € (5 places), puis 690 € (10 places), puis 990 €
+- **Versions** : telle quelle, en marque blanche ou sur mesure
+- **Pour la découvrir** : démo en ligne, puis appel découverte de 20 minutes dans l'application
+- **Tarif** : selon la version, donné pendant l'appel découverte ou par message
 
 ### Quiz des Quatre Saisons — gratuit
 - **URL** : https://www.angeliquerobin.com/quatre-saisons

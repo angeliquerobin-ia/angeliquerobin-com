@@ -194,168 +194,151 @@
   .benef-grid.benef-3 { grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
   @media (max-width: 820px) { .benef-grid.benef-3 { grid-template-columns: 1fr; } }
 </style>
+<style>
+  .histoire { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: center; }
+  .histoire img { width: 100%; height: auto; display: block; }
+  .versions { align-items: stretch; }
+  .versions .demo-carte { display: flex; flex-direction: column; }
+  .versions .demo-carte p { margin: 0 0 16px !important; }
+  .versions .demo-carte .pour { margin-top: auto !important; padding-top: 18px; border-top: 1px solid var(--sauge); }
+  .versions .demo-carte .btn { margin-top: 8px; padding: 14px 18px !important; }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; text-align: left; }
+  @media (max-width: 820px) { .histoire, .duo { grid-template-columns: 1fr; gap: 32px; } .histoire img { max-width: 340px; margin: 0 auto; } }
+</style>
 <section class="hero-bota">
   <div class="cadre hero-duo" style="background: none; padding-left: 0; padding-right: 0; min-height: 0;">
     <div class="txt">
-      <div class="label">Cléobule · version bêta</div>
-      <h1 class="lead" style="font-size: clamp(30px, 3.2vw, 40px); line-height: 1.2;">Pour les coachs indépendants qui accompagnent leurs clients <em>en séances individuelles.</em></h1>
-      <p class="lead" style="font-size: clamp(20px, 1.9vw, 24px); line-height: 1.45; margin: 0 0 16px;">Je t’installe le système en 3 heures. Dès ta première séance en visio sur l’application, ton compte rendu t’attend, prêt à être lu.</p>
-      <p class="lead" style="font-size: clamp(20px, 1.9vw, 24px); line-height: 1.45; margin: 0 0 26px;">Tes clients retrouvent leur suivi dans leur espace personnel, avec un effet waouh à la clé.</p>
-      <p class="body" style="margin: 0 0 36px;">Cléobule est une application à toi, installée sur ton propre serveur, donc sans abonnement Cléobule. Elle réunit ta visio, ton suivi et ton IA, pour offrir à chaque coaché un suivi cinq étoiles.</p>
+      <div class="label">Cléobule · l’application des coachs indépendants</div>
+      <h1 class="lead" style="font-size: clamp(32px, 3.6vw, 46px); line-height: 1.18;">Sois pleinement présent·e en séance. <em>Cléobule prépare ton suivi.</em></h1>
+      <p class="lead" style="font-size: clamp(20px, 1.9vw, 24px); line-height: 1.45; margin: 0 0 22px;">Cléobule réunit ta visio, ton suivi client et ton IA dans une application à toi, installée sur ton propre serveur, sans abonnement Cléobule.</p>
+      <p class="body" style="margin: 0 0 36px;">Après ta séance, tu retrouves un brouillon de compte rendu. Tu le relis, tu le publies, et ton client le reçoit dans son espace personnel.</p>
       <a href="#demo" class="btn btn-pf">Découvrir la démo</a>
-      <p class="body mention">Visio intégrée, tu n’as plus besoin de Zoom · Séances au cabinet enregistrées sur ton téléphone puis intégrées dans l’application pour le suivi</p>
+      <p class="body mention">Pour les coachs qui accompagnent en séances individuelles, en visio ou au cabinet.</p>
     </div>
     <img class="hero-visuel" src="assets/cleobule-apercu.webp" width="1200" height="1800" alt="Aperçu de Cléobule : l’espace de suivi de la coach sur ordinateur et le compte rendu de séance reçu par la cliente sur téléphone">
   </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 112px 40px 0px;">
-  <div class="fond-vert" style="max-width: 1040px; margin: 0 auto; padding: 88px 60px;">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 32px;">Le temps passé à faire <em>ton suivi à la main</em></h2>
-    <p class="body" style="margin: 0;">Tu penses certainement à&nbsp;:</p>
-  </div>
-  <div class="benef-grid">
-    <div class="benef"><h3>Les notes à reprendre</h3><p class="body">Une partie de ton attention part dans l’écriture pendant la séance, et il faut encore tout remettre au propre après.</p></div>
-    <div class="benef"><h3>Un suivi éparpillé</h3><p class="body">Un carnet, des fichiers, des mails et ta mémoire. <em>«&nbsp;Avant chaque séance, je dois fouiller partout pour me rappeler où on en était.&nbsp;»</em></p></div>
-    <div class="benef"><h3>Les mails à envoyer</h3><p class="body">Le compte rendu, les exercices, le rappel du prochain rendez-vous, un par un, à chaque personne.</p></div>
-    <div class="benef"><h3>La préparation le soir</h3><p class="body">Relire, te remettre dans le contexte, réfléchir à la suite, souvent le soir ou entre deux rendez-vous.</p></div>
-  </div>
+<section>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div class="histoire">
+      <img src="assets/portrait-angelique.webp" alt="Portrait d’Angélique Robin" loading="lazy">
+      <div>
+        <h2 class="lead h2v" style="margin-bottom: 32px;">J’ai d’abord créé Cléobule <em>pour moi</em></h2>
+        <p class="body" style="margin: 0 0 22px;">Moi, c’est Angélique. Je suis coach de vie, et geek depuis toujours.</p>
+        <p class="body" style="margin: 0 0 22px;">Je m’épuisais sur le suivi de mes séances. Je voulais mieux m’organiser, offrir un meilleur suivi à mes clients, et utiliser l’IA de manière légale. Alors j’ai créé l’application qu’il me fallait.</p>
+        <p class="lead" style="font-size: clamp(22px, 2.2vw, 27px); line-height: 1.4; margin: 0 0 22px;">Depuis deux mois, je coache mes clients dedans. <em>Et je la trouve extraordinaire.</em></p>
+        <p class="body" style="margin: 0 0 22px;">Tout commence par l’appel découverte, directement dans l’application. Quand on décide de travailler ensemble, l’onboarding prend une minute. Ensuite, nos séances se passent au même endroit&nbsp;: je n’ai plus besoin de Zoom.</p>
+        <p class="body" style="margin: 0 0 22px;">La confidentialité de mes clients est respectée. L’IA ne travaille qu’avec leur accord, sur une version pseudonymisée de nos échanges.</p>
+        <p class="body" style="margin: 0 0 22px;">Et puis il y a la supervision intégrée. Après chaque séance, elle me montre ce que j’ai pu laisser passer. Je m’améliore, et je sers mieux mes clients. Ça, c’est juste dingue.</p>
+        <p class="body" style="margin: 0;">Puis je me suis dit que je pouvais en faire profiter les autres coachs. Pour leur rendre du temps de vie, pour eux et pour leur famille. Ou pour leur permettre d’accompagner plus de monde sans y laisser leur équilibre.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 1040px; margin: 0 auto;">
+<section class="fond-vert">
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 0;">Le suivi à la main, <em>est-ce que ça te parle&#8202;?</em></h2>
+    </div>
+    <div class="benef-grid">
+      <div class="benef"><h3>Les notes à reprendre</h3><p class="body">Une partie de ton attention part dans l’écriture pendant la séance, et il faut encore tout remettre au propre après.</p></div>
+      <div class="benef"><h3>Un suivi éparpillé</h3><p class="body">Un carnet, des fichiers, des mails et ta mémoire. Avant chaque séance, tu cherches où vous en étiez.</p></div>
+      <div class="benef"><h3>Les mails à envoyer</h3><p class="body">Le compte rendu, les exercices, le rappel du prochain rendez-vous, un par un, à chaque personne.</p></div>
+      <div class="benef"><h3>La préparation le soir</h3><p class="body">Relire, te remettre dans le contexte, réfléchir à la suite, souvent entre deux rendez-vous.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
     <div style="text-align: center; max-width: 40rem; margin: 0 auto 48px;">
       <h2 class="lead h2v" style="margin-bottom: 30px;">Combien de temps <em>tu pourrais récupérer</em></h2>
       <p class="body" style="margin: 0;">Faisons le calcul ensemble, sur un exemple. <strong>Si Cléobule te fait gagner 15 minutes de suivi par séance, et que tu fais 3 séances par jour&nbsp;:</strong></p>
     </div>
     <div class="infos-grid infos-grid--aura">
       <div class="info"><p class="lbl">Par jour</p><p class="val">45 minutes récupérées</p></div>
-      <div class="info"><p class="lbl">Par semaine</p><p class="val">3&nbsp;h&nbsp;45, sur 5 jours</p></div>
       <div class="info"><p class="lbl">Par mois</p><p class="val">15 heures, sur 20 jours travaillés</p></div>
+      <div class="info"><p class="lbl">Soit</p><p class="val">presque deux journées</p></div>
     </div>
     <div style="text-align: center; max-width: 40rem; margin: 48px auto 0;">
-      <p class="body" style="margin: 0 0 22px;">Soit presque <strong>2 journées de 8 heures</strong> rendues chaque mois.</p>
-      <p class="body" style="margin: 0 0 22px;">Et si ton heure vaut 60&nbsp;€, ces 15 heures représentent <strong>900&nbsp;€ de temps par mois</strong>. Du temps que tu peux consacrer à une personne de plus, à ta famille ou à ton repos.</p>
-      <p class="body" style="margin: 0; font-size: 13px !important;"><em>Ce calcul est un exemple&nbsp;: il dépend du temps que te prend aujourd’hui ton suivi, de ton nombre de séances et de ton tarif.</em></p>
+      <p class="body" style="margin: 0 0 22px;">Si ton heure vaut 60&nbsp;€, ces 15 heures représentent <strong>900&nbsp;€ de temps chaque mois</strong>. À toi de choisir ce que tu en fais&nbsp;: une personne de plus, ta famille ou ton repos.</p>
+      <p class="body" style="margin: 0; font-size: 13px !important;"><em>Ce calcul est un exemple. Il dépend du temps que te prend aujourd’hui ton suivi, de ton nombre de séances et de ton tarif.</em></p>
+      <p class="lead" style="font-size: clamp(22px, 2.4vw, 28px); line-height: 1.45; margin: 48px 0 0;">Parce qu’un coach reposé, <em>c’est un meilleur coach.</em></p>
     </div>
   </div>
-</section>
-
-<section class="fond-sauge">
-<div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 32px;">Imagine si tu pouvais enfin <em>regagner ce temps</em></h2>
-    <p class="body" style="margin: 0;">Sans te battre avec la technique, et dans le respect de la confidentialité que tu dois à tes clients. Tu pourrais&nbsp;:</p>
-  </div>
-  <div class="benef-grid">
-    <div class="benef"><h3>Prendre une personne de plus</h3><p class="body">Le temps que tu passais sur le suivi redevient du temps pour accompagner.</p></div>
-    <div class="benef"><h3>Partir plus tôt du cabinet</h3><p class="body">Ta journée se termine quand ta dernière séance se termine.</p></div>
-    <div class="benef"><h3>Profiter de ta famille</h3><p class="body">Tes soirées redeviennent les tiennes, pour toi et pour celles et ceux que tu aimes.</p></div>
-    <div class="benef"><h3>Ne plus jongler entre les outils</h3><p class="body">Ta visio, ton suivi et ton IA sont au même endroit&nbsp;: tu peux laisser Zoom de côté.</p></div>
-  </div>
-  <p class="lead" style="font-size: clamp(22px, 2.4vw, 28px); line-height: 1.45; margin: 72px auto 0; max-width: 40rem; text-align: center;">Parce qu’un coach reposé, <em>c’est un meilleur coach.</em></p>
-</div>
-</section>
-
-<section>
-<div style="max-width: 1240px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 32px;">Tu accompagnes, <em>Cléobule s’occupe du reste</em></h2>
-    <p class="body" style="margin: 0;">Ton rôle reste le même&nbsp;: écouter, sentir, décider. L’IA soutient ton accompagnement, elle ne le remplace pas.</p>
-  </div>
-  <div class="benef-grid benef-3">
-    <div class="benef"><h3>Tu es pleinement là</h3><p class="body">Pendant la séance, tu n’as plus rien à noter. Tu restes avec la personne en face de toi, à l’écoute, dans le lien.</p></div>
-    <div class="benef"><h3>L’IA prépare</h3><p class="body">Elle rédige un brouillon de compte rendu relié à ce qui a été dit, et prépare ta prochaine séance.</p></div>
-    <div class="benef"><h3>Tu relis, tu publies</h3><p class="body">Tu corriges, tu décides, tu publies. Ton client retrouve son suivi dans son espace.</p></div>
-  </div>
-</div>
-</section>
-
-<section style="max-width: 1120px; margin: 0 auto; padding: 0 40px;">
-  <div class="fond-aura encart-ia">
-    <div style="max-width: 44rem; margin: 0 auto 48px; text-align: center;">
-      <h3 class="lead" style="font-size: clamp(24px, 2.4vw, 30px); line-height: 1.35; margin: 0;">L’IA seule ne suffit pas. Il te manque souvent&nbsp;:</h3>
-    </div>
-    <div class="benef-grid">
-      <div class="benef"><h3>L’accord de tes clients</h3><p class="body">Sans lui, tu ne peux pas utiliser l’IA l’esprit tranquille.</p></div>
-      <div class="benef"><h3>Les bons prompts</h3><p class="body">Sans les bonnes consignes, l’IA ne te rend pas un travail efficace, et tu repasses derrière.</p></div>
-      <div class="benef"><h3>Une retranscription fiable</h3><p class="body">Si ce qui s’est dit en séance n’est pas retranscrit fidèlement, tu ne peux pas t’y fier.</p></div>
-      <div class="benef"><h3>Un cadre sûr</h3><p class="body">Faire passer le contenu d’une séance par une IA grand public sort du cadre du RGPD et de la confidentialité que tu dois à tes clients.</p></div>
-    </div>
-  </div>
-</section>
-
-<section style="max-width: 880px; margin: 0 auto; padding: 112px 40px; text-align: center;">
-  <p class="lead" style="font-size: clamp(22px, 2.4vw, 28px); line-height: 1.45; margin: 0;"><em>La vraie approche, c’est de pouvoir</em> <strong style="font-weight: 800;">utiliser l’IA avec l’accord de tes clients, dans un système qui automatise tout ton suivi, de l’onboarding au CRM en passant par la visio.</strong></p>
 </section>
 
 <section class="fond-sauge">
   <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
     <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-      <div class="label" style="margin-bottom: 22px;">Avec Cléobule</div>
-      <h2 class="lead h2v">Tout ce que Cléobule <em>change pour toi</em></h2>
+      <h2 class="lead h2v" style="margin-bottom: 32px;">Tu accompagnes, <em>Cléobule s’occupe du reste</em></h2>
+      <p class="body" style="margin: 0;">Ton rôle reste le même&nbsp;: écouter, sentir, décider. L’IA soutient ton accompagnement, elle ne le remplace pas.</p>
     </div>
-    <div class="benef-grid">
-      <div class="benef"><h3>Tu peux te passer de Zoom</h3><p class="body">La visio est intégrée à Cléobule&nbsp;: tes séances se font directement dans l’application, sur ton propre serveur. Un outil de moins à gérer, et des séances qui ne passent plus par une plateforme extérieure.</p></div>
-      <div class="benef"><h3>Tes séances au cabinet aussi</h3><p class="body">Tu reçois en présentiel&#8202;? Enregistre ta séance avec le micro de ton téléphone, puis dépose-la dans Cléobule. Elle la traite comme une visio et s’occupe du suivi de la personne.</p></div>
-      <div class="benef"><h3>Des séances préparées en quelques minutes</h3><p class="body">Avec l’IA intégrée, à partir d’une version pseudonymisée de la séance.</p></div>
-      <div class="benef"><h3>Une supervision après chaque séance</h3><p class="body">Elle te montre à côté de quoi tu es passé·e, pour affiner ta pratique en continu.</p></div>
-      <div class="benef"><h3>Cléobule t’appartient</h3><p class="body">Cléobule est installée sur ton propre serveur. Tu restes propriétaire de tes données et de ton outil, en toute souveraineté.</p></div>
-      <div class="benef"><h3>Une posture renforcée</h3><p class="body">Ton client évolue dans une interface personnelle tirée à quatre épingles. Tu renforces ta posture professionnelle, tout en procurant un suivi encore plus efficace à tes clients.</p></div>
-    </div>
-    <div style="text-align: center; margin-top: 64px;">
-      <a href="#demo" class="btn btn-pf">Découvrir la démo</a>
+    <div class="benef-grid benef-3">
+      <div class="benef"><h3>Tu es pleinement là</h3><p class="body">Pendant la séance, tu n’as plus à tout noter. Tu restes avec la personne en face de toi, à l’écoute, dans le lien.</p></div>
+      <div class="benef"><h3>L’IA prépare</h3><p class="body">Elle rédige un brouillon de compte rendu relié à ce qui a été dit, propose des exercices et prépare ta prochaine séance.</p></div>
+      <div class="benef"><h3>Tu relis, tu publies</h3><p class="body">Tu corriges, tu décides, tu publies. Ton client retrouve son suivi dans son espace.</p></div>
     </div>
   </div>
 </section>
 
 <section>
-<div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 32px;">Un accompagnement <em>cinq étoiles</em></h2>
-    <p class="body" style="margin: 0;">Avec Cléobule, tes clients ne reçoivent pas seulement une séance. Ils entrent dans un espace pensé pour eux, à la hauteur du soin que tu mets dans ton travail.</p>
-  </div>
-  <div class="benef-grid">
-    <div class="benef"><h3>Une interface personnelle de visio</h3><p class="body">Tes séances se font dans ta propre salle, sur ton serveur. Ta visio ne part plus aux États-Unis avec Zoom.</p></div>
-    <div class="benef"><h3>Un espace de suivi pour chaque personne</h3><p class="body">Ses comptes rendus, ce qu’elle a à faire, ses ressources et son contrat, réunis au même endroit et accessibles à tout moment.</p></div>
-    <div class="benef"><h3>Un compte rendu après chaque séance</h3><p class="body">Relu et publié par tes soins, il arrive directement dans son espace. Ton client repart avec une trace claire de son chemin.</p></div>
-    <div class="benef"><h3>Un suivi qui se voit</h3><p class="body">Objectifs, actions, progression : chaque personne mesure ce qu’elle a parcouru avec toi.</p></div>
-  </div>
-</div>
-</section>
-
-<section style="max-width: 1120px; margin: 0 auto; padding: 0px 40px 0px;">
-  <div class="fond-vert encart-ia">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 32px;">L’IA, avec <em>l’accord de tes clients</em></h2>
-    <p class="body" style="margin: 0;">L’audio et la transcription restent sur ton serveur. L’IA ne travaille qu’à trois conditions, et c’est ce qui te permet de l’utiliser l’esprit tranquille.</p>
-  </div>
-  <div class="benef-grid benef-grid--trois">
-    <div class="benef"><h3>L’accord de ton client</h3><p class="body">Sans son accord, aucun traitement par l’IA. Il se donne à la signature du contrat et se retire à tout moment depuis son espace.</p></div>
-    <div class="benef"><h3>La pseudonymisation</h3><p class="body">Avant toute lecture par Claude, le prénom devient un pseudonyme, et les noms que tu as choisi de masquer disparaissent aussi.</p></div>
-    <div class="benef"><h3>Ta relecture</h3><p class="body">L’IA prépare des brouillons. Rien n’est visible par ton client tant que tu ne l’as pas relu et publié.</p></div>
-  </div>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 0;">Ce que Cléobule <em>change pour toi</em></h2>
+    </div>
+    <div class="benef-grid">
+      <div class="benef"><h3>Tout commence dans l’application</h3><p class="body">Tu y fais ton appel découverte, puis l’onboarding de ton client en une minute.</p></div>
+      <div class="benef"><h3>Ta visio est intégrée</h3><p class="body">Tes séances se font dans ta propre salle, sur ton serveur. Tu peux laisser Zoom de côté.</p></div>
+      <div class="benef"><h3>Tes séances au cabinet comptent aussi</h3><p class="body">Enregistre-les avec le micro de ton téléphone, dépose-les dans Cléobule, et le suivi se prépare comme pour une visio.</p></div>
+      <div class="benef"><h3>Tu prépares tes séances en quelques minutes</h3><p class="body">L’IA te remet dans le contexte à partir de ce qui s’est dit la fois d’avant.</p></div>
+      <div class="benef"><h3>Tu as une supervision après chaque séance</h3><p class="body">Elle attire ton attention sur ce que tu as pu laisser passer, pour affiner ta pratique en continu.</p></div>
+      <div class="benef"><h3>Cléobule t’appartient</h3><p class="body">Tu restes propriétaire de ton outil et de tes données.</p></div>
+    </div>
+    <div style="text-align: center; margin-top: 64px;"><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
   </div>
 </section>
 
-<section style="max-width: 880px; margin: 0 auto; padding: 112px 40px 112px; text-align: center;">
-  <h2 class="lead h2v" style="margin-bottom: 36px; text-align: center;">Qui se cache <em>derrière Cléobule</em>&#8202;?</h2>
-  <p class="body" style="margin: 0 0 22px;">Moi, c’est Angélique. Je suis coach de vie, et geek depuis toujours. Quand j’ai créé Cléobule, j’avais quelques idées en tête&nbsp;: je voulais mieux m’organiser et améliorer mon suivi client, tout en utilisant l’IA de manière légale.</p>
-  <p class="body" style="margin: 0 0 22px;">Je voulais aussi arrêter de m’épuiser sur le suivi de mes séances.</p>
-  <p class="body" style="margin: 0;">Puis je me suis dit que c’était une application tellement incroyable que je pouvais en faire profiter les autres coachs, et leur permettre de regagner du temps de vie pour eux et leur famille. Ou même de prendre plus de clients, sans plus de friction sur leur équilibre pro/perso&nbsp;!</p>
+<section class="fond-vert">
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 32px;">Ce que tes clients <em>reçoivent</em></h2>
+      <p class="body" style="margin: 0;">Tes clients entrent dans un espace pensé pour eux, à la hauteur du soin que tu mets dans ton travail.</p>
+    </div>
+    <div class="benef-grid benef-3">
+      <div class="benef"><h3>Un espace personnel</h3><p class="body">Leurs comptes rendus, leurs actions, leurs ressources et leur contrat au même endroit.</p></div>
+      <div class="benef"><h3>Un compte rendu relu par toi</h3><p class="body">Après chaque séance, pour garder une trace claire de leur chemin.</p></div>
+      <div class="benef"><h3>Un suivi qui se voit</h3><p class="body">Objectifs, actions, progression. Chaque personne mesure ce qu’elle a parcouru avec toi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 32px;">L’IA, avec <em>l’accord de tes clients</em></h2>
+      <p class="body" style="margin: 0;">Copier le contenu d’une séance dans une IA grand public met en jeu la confidentialité que tu dois à tes clients. Dans Cléobule, l’IA ne travaille qu’à trois conditions.</p>
+    </div>
+    <div class="benef-grid benef-3">
+      <div class="benef"><h3>L’accord de ton client</h3><p class="body">Sans lui, aucun traitement par l’IA. Il se donne à la signature du contrat et se retire à tout moment depuis son espace.</p></div>
+      <div class="benef"><h3>La pseudonymisation</h3><p class="body">Avant toute lecture par Claude, le prénom devient un pseudonyme, et les noms que tu as choisi de masquer disparaissent aussi.</p></div>
+      <div class="benef"><h3>Ta relecture</h3><p class="body">L’IA prépare des brouillons. Ton client ne voit rien tant que tu n’as pas relu et publié.</p></div>
+    </div>
+    <p class="body" style="margin: 56px auto 0; max-width: 40rem; text-align: center;">L’audio et la transcription d’origine restent sur ton serveur. Seule la version pseudonymisée est transmise à Claude.</p>
+  </div>
 </section>
 
 <section class="fond-aura" id="demo">
   <div style="padding: 112px 40px; max-width: 1040px; margin: 0 auto; text-align: center;">
     <h2 class="lead h2v" style="margin-bottom: 30px;">Vois Cléobule <em>de tes propres yeux</em></h2>
-    <p class="body" style="margin: 0 auto 56px; max-width: 40rem;">Cléobule est encore en version bêta. Plutôt que de te promettre des résultats, je te montre l’application telle qu’elle est. La démo en ligne te donne deux accès&nbsp;:</p>
+    <p class="body" style="margin: 0 auto 56px; max-width: 40rem;">Plutôt que de te promettre des résultats, je te montre l’application telle qu’elle est. La démo te donne deux accès&nbsp;:</p>
     <div class="demo-grid">
-      <div class="demo-carte"><div class="num">01</div><h3>L’interface de tes clients</h3><p class="body">Ce que la personne que tu accompagnes voit&nbsp;: son espace, son suivi, ce qu’elle reçoit après chaque séance.</p></div>
-      <div class="demo-carte"><div class="num">02</div><h3>Ton interface d’administration</h3><p class="body">Ce que tu vois, toi&nbsp;: tes séances, ton suivi client et l’IA intégrée.</p></div>
+      <div class="demo-carte"><div class="num">01</div><h3>L’espace de tes clients</h3><p class="body">Ce que voit la personne que tu accompagnes, et ce qu’elle reçoit après chaque séance.</p></div>
+      <div class="demo-carte"><div class="num">02</div><h3>Ton espace de coach</h3><p class="body">Tes séances, ton suivi client et l’IA intégrée.</p></div>
     </div>
-    <p class="body" style="margin: 56px auto 40px; max-width: 40rem;">La démo contient des exemples de cas clients fictifs, pour que tu voies Cléobule en situation sans qu’aucune vraie donnée ne soit exposée.</p>
+    <p class="body" style="margin: 56px auto 40px; max-width: 40rem;">Les cas clients de la démo sont fictifs&nbsp;: aucune vraie donnée n’est exposée.</p>
     <form id="demo-form" class="demo-carte" style="max-width: 38rem; margin: 0 auto; display: grid; gap: 18px;">
       <div style="display: grid; gap: 6px;">
         <label for="demo-prenom" class="body">Ton prénom</label>
@@ -382,64 +365,80 @@
         <span id="demo-consentement-texte">J’accepte de recevoir par e-mail mon accès à la démo de Cléobule et un lien pour réserver un appel, et qu’Angélique me contacte par téléphone au sujet de Cléobule. Je peux me désinscrire à tout moment. <a href="/mentions-legales">En savoir plus sur mes données</a>.</span>
       </label>
       <button type="submit" class="btn" style="cursor: pointer; justify-self: center;">Recevoir mon accès</button>
+      <p class="body" style="font-size: 14px !important; text-align: center;">Tu reçois ton accès par e-mail, avec une invitation à un appel découverte avec moi, directement dans Cléobule.</p>
       <p id="demo-error" class="body" role="alert" style="display: none; margin: 0;"></p>
     </form>
     <p id="demo-success" class="body" role="status" style="display: none; margin: 0 auto; max-width: 30rem;"></p>
   </div>
 </section>
 
-<section style="max-width: 1040px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
-    <h2 class="lead h2v" style="margin: 0;">Les questions <em>que tu te poses peut-être</em></h2>
-  </div>
-  <div class="benef-grid">
-    <div class="benef"><h3>Je ne suis pas à l’aise avec la technique</h3><p class="body">Tu n’as pas à l’être. Je m’occupe de l’installation sur ton serveur, et tu utilises ensuite Cléobule comme n’importe quelle application.</p></div>
-    <div class="benef"><h3>Mes séances sont confidentielles</h3><p class="body">L’audio et la transcription restent sur ton serveur. L’IA ne lit qu’une version pseudonymisée, et seulement avec l’accord de ton client.</p></div>
-    <div class="benef"><h3>Encore un outil de plus&#8202;?</h3><p class="body">Au contraire&nbsp;: ta visio, tes comptes rendus, ton suivi et l’espace de tes clients se retrouvent au même endroit.</p></div>
-    <div class="benef"><h3>Et si un client refuse l’IA&#8202;?</h3><p class="body">Son accompagnement ne change pas. Tu gardes la visio et le suivi, et tu rédiges toi-même son compte rendu.</p></div>
-    <div class="benef"><h3>Je reçois aussi au cabinet</h3><p class="body">Enregistre ta séance avec le micro de ton téléphone et dépose-la dans Cléobule, elle la traite comme une visio.</p></div>
-    <div class="benef"><h3>C’est un investissement</h3><p class="body">Il n’y a pas d’abonnement Cléobule, nous pouvons en parler avant que tu décides, et tu as une garantie satisfait ou remboursé avec un essai de 20 jours, hors installation (90&nbsp;€).</p></div>
-  </div>
-</section>
-
-<section style="max-width: 1120px; margin: 0 auto; padding: 0 40px;">
-  <div class="fond-sauge encart-ia" style="text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 30px;">Le tarif de <em>la version bêta</em></h2>
-    <p class="lead" style="font-size: clamp(22px, 2.4vw, 28px); line-height: 1.45; margin: 0 auto 32px; max-width: 40rem;">Un coach reposé, pleinement présent en séance, avec un suivi cinq étoiles <em>qui ne lui prend plus ses soirées.</em></p>
-    <p class="body" style="margin: 0 auto 56px; max-width: 40rem;">Cléobule est encore en version bêta&nbsp;: les premières places sont proposées moins cher. Posséder ton outil, c’est mieux que de le louer chaque mois&nbsp;: il n’y a pas d’abonnement Cléobule.</p>
-    <div class="demo-grid demo-grid--trois">
-      <div class="demo-carte"><div class="num">490&nbsp;€</div><h3>Bêta</h3><p class="body">Les 5 premières places.</p></div>
-      <div class="demo-carte"><div class="num">690&nbsp;€</div><h3>Bêta</h3><p class="body">Les 10 places suivantes.</p></div>
-      <div class="demo-carte"><div class="num">990&nbsp;€</div><h3>Prix normal</h3><p class="body">Ensuite.</p></div>
-      <div class="demo-carte demo-carte--large"><h3>Ce que tu reçois</h3><ul class="body offre-liste"><li>L’installation sur ton propre serveur, en 3 heures, faite par mes soins.</li><li>Les mises à jour pendant 1 an.</li><li>Le support par e-mail.</li><li>Une garantie satisfait ou remboursé avec un essai de 20 jours, hors installation (90&nbsp;€).</li></ul></div>
-      <div class="demo-carte demo-carte--large"><h3>Tu reçois aussi</h3><p class="body" style="margin-bottom: 14px;"><strong>Le kit d’annonce à tes clients.</strong> Un e-mail type et un script de 2 minutes pour leur présenter Cléobule et demander leur accord, sans gêne.</p><p class="body"><strong>L’atelier questions-réponses.</strong> Une fois par mois pendant 3 mois, on se retrouve entre coachs pour répondre à tes questions, partager les ajustements qui accélèrent ton suivi et voir comment d’autres ont gagné leurs premières heures.</p></div>
-      <div class="demo-carte demo-carte--large"><h3>Deux façons de régler</h3><p class="body">En une fois, 490&nbsp;€, et je t’installe Cléobule en priorité. Ou en 2 fois, 2&nbsp;×&nbsp;260&nbsp;€, soit 520&nbsp;€ au total.</p></div>
-      <div class="demo-carte demo-carte--large"><h3>En marque blanche</h3><p class="body">Tu peux la garder sous le nom Cléobule, ou la mettre en marque blanche, avec ton nom, ton logo, tes couleurs et même des fonctionnalités personnalisées. Tes clients retrouvent un espace soigné qui te ressemble, gage du sérieux et du soin que tu mets à bien faire les choses pour eux. Sur devis.</p></div>
+<section class="fond-sauge">
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 0;">Trois façons d’avoir <em>ta Cléobule</em></h2>
     </div>
-    <p class="body" style="margin: 40px auto 0; max-width: 40rem;">À prévoir à côté&nbsp;: un abonnement serveur et ton abonnement Claude. De mon côté, le même serveur héberge mon site web et Cléobule.</p>
+    <div class="demo-grid demo-grid--trois versions">
+      <div class="demo-carte"><h3>Telle quelle</h3><p class="body"><strong>L’application Cléobule, prête à l’emploi.</strong></p><p class="body">Tu l’achètes une fois et tu y as accès à vie, sans abonnement Cléobule.</p><p class="body">Je peux l’installer pour toi sur ton serveur, en option.</p><p class="body pour">Pour toi si tu veux commencer vite et simplement.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
+      <div class="demo-carte"><h3>À ton image</h3><p class="body"><strong>Ta Cléobule en marque blanche.</strong></p><p class="body">Ton nom, tes couleurs, tes typographies, toute ton identité. Tes clients se sentent chez toi, du premier appel au dernier compte rendu.</p><p class="body">L’installation sur ton serveur est comprise.</p><p class="body pour">Pour toi si ton image compte autant que ton suivi.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
+      <div class="demo-carte"><h3>Sur mesure</h3><p class="body"><strong>Ta Cléobule, avec ce qu’il te manque.</strong></p><p class="body">On définit ensemble les fonctionnalités à ajouter pour ta pratique, et je te fais un devis selon tes besoins.</p><p class="body">L’installation sur ton serveur est comprise.</p><p class="body pour">Pour toi si ta façon de travailler demande un outil à part.</p><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
+    </div>
+    <div class="duo" style="margin-top: 24px;">
+      <div class="demo-carte"><h3>Des mises à jour automatiques</h3><p class="body">Avec les trois versions. Je mets en place une automatisation qui s’en charge pour toi.</p></div>
+      <div class="demo-carte"><h3>Un support client pendant 6 mois</h3><p class="body">Avec les trois versions, par e-mail. Tu as une question, tu m’écris.</p></div>
+    </div>
   </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 760px; margin: 0 auto; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 30px;">20 jours pour l’essayer <em>sur tes vraies séances</em></h2>
-    <p class="body" style="margin: 0;">Essaie Cléobule pendant 20 jours à partir de sa mise en service, avec tes clients, en conditions réelles. Si tu trouves que Cléobule ne te fait pas gagner de temps et ne valorise pas ton accompagnement auprès de tes clients, écris-moi par e-mail avant la fin du 20<sup>e</sup> jour, et je te rembourse ta licence. Une seule condition&nbsp;: avoir mené au moins 3 séances réelles dans Cléobule. Hors installation (90&nbsp;€).</p>
+<section>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 30px;">Et <em>le tarif&#8202;?</em></h2>
+      <p class="body" style="margin: 0 0 22px;">Il dépend de la version que tu choisis. Explore d’abord la démo. Tu reçois ensuite un e-mail pour réserver un appel découverte de 20 minutes, directement dans Cléobule&nbsp;: on parle de ta pratique, et tu vois l’application en action. Je te donne le prix exact pendant l’appel, et tu décides tranquillement.</p>
+      <p class="body" style="margin: 0;"><strong>Si Cléobule n’est pas faite pour toi, je te le dirai.</strong></p>
+    </div>
+    <h3 class="lead" style="font-size: 24px; margin: 64px 0 32px; text-align: center;">À prévoir à côté</h3>
+    <div class="benef-grid">
+      <div class="benef"><h3>Un abonnement Claude Pro</h3><p class="body">21,60&nbsp;€ TTC par mois (tarif France, décembre 2026). C’est l’IA qui prépare tes comptes rendus.</p></div>
+      <div class="benef"><h3>Un abonnement serveur</h3><p class="body">Pour héberger ta Cléobule. Je t’explique lequel choisir et combien il coûte avant que tu décides.</p></div>
+    </div>
+    <div style="text-align: center; margin-top: 56px;"><a href="#demo" class="btn btn-pf">Découvrir la démo</a></div>
   </div>
 </section>
 
 <section class="fond-vert">
-  <div style="max-width: 760px; margin: 0 auto; padding: 112px 40px; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 30px;">Pourquoi <em>maintenant</em></h2>
-    <p class="body" style="margin: 0 0 40px;">5 places à 490&nbsp;€, disponibles jusqu’au 20 novembre. Je limite à 5 parce que j’installe chaque application moi-même et que je veux rester disponible pour chaque coach pendant ses 20 premiers jours. À cette date, ou dès la 5<sup>e</sup> place prise, le prix passe à 690&nbsp;€ pour les 10 suivantes, puis à 990&nbsp;€.</p>
-    <a href="#demo" class="btn btn-pf">Découvrir la démo</a>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 0;">Est-ce que Cléobule <em>est faite pour toi&#8202;?</em></h2>
+    </div>
+    <div class="benef-grid">
+      <div class="benef"><h3>Oui, si</h3><p class="body">Tu accompagnes en séances individuelles, ton suivi déborde sur tes soirées et tu veux un outil qui t’appartient.</p></div>
+      <div class="benef"><h3>Sans doute pas, si</h3><p class="body">Tu cherches une IA qui envoie les comptes rendus sans ta relecture, ou tu ne souhaites ni serveur ni abonnement Claude.</p></div>
+    </div>
   </div>
 </section>
 
-<section style="max-width: 1240px; margin: 0 auto; padding: 112px 40px 112px;">
-  <div style="max-width: 920px; margin: 0 auto; text-align: center;">
-    <h2 class="lead h2v" style="margin-bottom: 30px;">Seule, ou avec <em>Cléobule Académie</em></h2>
-    <p class="body" style="max-width: 38rem; margin: 0 auto 40px;">Cléobule peut s’acquérir seule. Sache qu’elle est aussi incluse dans Cléobule Académie, la formation de groupe pour construire ton propre système IA, créer ta communication, ton site web, ton marketing facilement. Une différence&nbsp;: tu l’installes toi-même, puisque je t’apprends à le faire&nbsp;!</p>
-    <a href="/cleobule-academie" class="btn btn-pf">Découvrir Cléobule Académie</a>
+<section>
+  <div style="max-width: 1040px; margin: 0 auto; padding: 112px 40px;">
+    <div style="max-width: 44rem; margin: 0 auto 56px; text-align: center;">
+      <h2 class="lead h2v" style="margin-bottom: 0;">Les questions <em>que tu te poses peut-être</em></h2>
+    </div>
+    <div class="benef-grid">
+      <div class="benef"><h3>Je ne suis pas à l’aise avec la technique</h3><p class="body">Tu n’as pas à l’être. Je peux prendre la main sur ton ordinateur à distance et installer Cléobule pour toi. C’est compris avec «&nbsp;À ton image&nbsp;» et «&nbsp;Sur mesure&nbsp;», et en option avec «&nbsp;Telle quelle&nbsp;». Ensuite, tu utilises Cléobule comme n’importe quelle application.</p></div>
+      <div class="benef"><h3>Mes séances sont confidentielles</h3><p class="body">L’audio et la transcription d’origine restent sur ton serveur. L’IA ne lit qu’une version pseudonymisée, et seulement avec l’accord de ton client.</p></div>
+      <div class="benef"><h3>Encore un outil de plus&#8202;?</h3><p class="body">Au contraire&nbsp;: ta visio, tes comptes rendus, ton suivi et l’espace de tes clients se retrouvent au même endroit.</p></div>
+      <div class="benef"><h3>Et si un client refuse l’IA&#8202;?</h3><p class="body">Son accompagnement ne change pas. Tu gardes la visio et le suivi, et tu rédiges toi-même son compte rendu.</p></div>
+      <div class="benef"><h3>Est-ce que je peux l’essayer avant&#8202;?</h3><p class="body">Cléobule est installée directement chez toi, sur ton serveur&nbsp;: il n’y a donc pas de période d’essai. Pour te décider, tu as la démo, avec l’espace de tes clients et le tien, puis un appel découverte avec moi, directement dans Cléobule.</p></div>
+      <div class="benef"><h3>Pourquoi le prix n’est-il pas affiché&#8202;?</h3><p class="body">Parce qu’il dépend de la version qu’il te faut. Tu peux aussi me le demander par message&nbsp;: je te réponds avec une fourchette, sans rendez-vous obligatoire.</p></div>
+      <div class="benef" style="grid-column: 1 / -1;"><h3>Quelle différence avec Cléobule Académie&#8202;?</h3><p class="body">Ici, tu as l’application, et 6 mois de support par e-mail. Cléobule Académie est une formation de groupe de deux mois, où tu apprends à construire tout ton système IA. Cléobule y est incluse. <a href="/cleobule-academie" style="text-decoration: underline;">Découvrir Cléobule Académie</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fond-aura">
+  <div style="max-width: 760px; margin: 0 auto; padding: 112px 40px; text-align: center;">
+    <h2 class="lead h2v" style="margin-bottom: 30px;">Et si ta journée se terminait <em>en même temps que ta dernière séance&#8202;?</em></h2>
+    <p class="body" style="margin: 0 0 40px;">Commence par regarder Cléobule en situation. On en parle ensuite, si tu en as envie.</p>
+    <a href="#demo" class="btn btn-pf">Découvrir la démo</a>
   </div>
 </section>
 
@@ -482,7 +481,7 @@
         </div>
     </div>
     <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 30px; flex-wrap: wrap; gap: 16px;">
-      <p class="body" style="font-size: 13px; color: var(--blanc); margin: 0;">© 2026 Angélique Robin · une vie plus grande · Dernière mise à jour : octobre 2026</p>
+      <p class="body" style="font-size: 13px; color: var(--blanc); margin: 0;">© 2026 Angélique Robin · une vie plus grande · Dernière mise à jour : décembre 2026</p>
       <div style="display: flex; gap: 20px; flex-wrap: wrap;">
         <a class="navlink body" href="/mentions-legales" style="font-size: 13px; color: var(--blanc);">Mentions légales</a>
         <a class="navlink body" href="/cgv" style="font-size: 13px; color: var(--blanc);">CGV</a>
