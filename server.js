@@ -215,7 +215,7 @@ Voici ton accès à la démo de Cléobule, l’application que j’ai créée po
 
 Tu y découvres l’accompagnement fictif de Nora, suivie par sa coach Camille. Tu arrives dans l’interface de la coach et, depuis le bandeau en haut de page, tu peux ouvrir l’espace de sa cliente. Tout est en lecture seule : explore à ton rythme, tu ne peux rien casser.
 
-Si tu as envie qu’on en parle, réserve un appel de 20 minutes avec moi :
+Tu veux voir ce que ça donnerait dans ta pratique ? Je te propose un appel découverte de 20 minutes, directement dans Cléobule : tu testes la visio en vrai. On parle de ta façon de travailler, je réponds à tes questions et je te donne le tarif de la version qui te convient.
 
 [Réserver mon appel](${DEMO_APPEL})
 
