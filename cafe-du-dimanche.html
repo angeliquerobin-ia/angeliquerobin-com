@@ -20,144 +20,25 @@
 <meta name="twitter:image" content="https://www.angeliquerobin.com/assets/og-angelique-robin-2026.jpg">
 <link rel="icon" type="image/png" href="/assets/favicon-lotus.png?v=20261007">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20261007">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/charte.css?v=20261226">
 <style>
-  :root {
-    --vert-nuit: #212B13;
-    --vert-profond: #3A4D22;
-    --sauge: #899273;
-    --jaune: #FBF1BC;
-    --creme: #F0ECE2;
-    --aura: #BAAFDE;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: var(--creme);
-    color: var(--vert-nuit);
-    font-family: 'Anonymous Pro', monospace;
-    -webkit-font-smoothing: antialiased;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-  .page {
-    width: 100%;
-    max-width: 540px;
-    padding: 60px 28px 40px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 36px;
-  }
-  .logo {
-    height: 80px;
-    width: auto;
-    opacity: 0.85;
-  }
-  .kicker {
-    font-family: 'Anonymous Pro', monospace;
-    font-size: 12px;
-    letter-spacing: 0.35em;
-    text-transform: uppercase;
-    color: var(--vert-profond);
-  }
-  .title {
-    font-family: 'Playfair Display', serif;
-    font-weight: 600;
-    font-size: clamp(2rem, 6vw, 2.8rem);
-    line-height: 1.15;
-    text-align: center;
-    color: var(--vert-nuit);
-  }
-  .title em {
-    font-style: italic;
-  }
-  .desc {
-    font-size: 15px;
-    line-height: 1.85;
-    text-align: center;
-    color: var(--vert-profond);
-    max-width: 420px;
-  }
-  .form-wrap {
-    width: 100%;
-    max-width: 400px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-  }
-  .form-wrap input[type="email"] {
-    width: 100%;
-    font-family: 'Anonymous Pro', monospace;
-    font-size: 15px;
-    padding: 14px 4px;
-    background: transparent;
-    border: none;
-    border-bottom: 2px solid var(--vert-nuit);
-    color: var(--vert-nuit);
-    outline: none;
-    transition: border-color 0.2s;
-  }
-  .form-wrap input[type="email"]:focus {
-    border-color: var(--vert-profond);
-  }
-  .form-wrap input[type="email"]::placeholder {
-    color: var(--vert-profond);
-    opacity: 0.7;
-  }
-  .form-wrap button {
-    width: 100%;
-    font-family: 'Anonymous Pro', monospace;
-    font-size: 13px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    padding: 16px 30px;
-    min-height: 56px;
-    background: var(--aura);
-    color: var(--vert-nuit);
-    border: none;
-    cursor: pointer;
-    transition: opacity 0.25s ease;
-  }
-  .form-wrap button:hover { opacity: 0.82; }
-  .form-wrap button:disabled { opacity: 0.5; cursor: default; }
-  .success {
-    font-size: 15px;
-    line-height: 1.6;
-    text-align: center;
-    color: var(--vert-profond);
-  }
-  .error {
-    font-size: 14px;
-    text-align: center;
-    color: var(--vert-nuit);
-  }
-  .note {
-    font-size: 13px;
-    color: var(--vert-profond);
-    text-align: center;
-  }
-  .back {
-    font-size: 13px;
-    color: var(--vert-profond);
-    text-decoration: none;
-    border-bottom: 1px solid var(--vert-profond);
-    padding-bottom: 1px;
-    transition: color 0.15s, border-color 0.15s;
-  }
-  .back:hover { color: var(--vert-nuit); border-color: var(--vert-nuit); }
+  body { min-height: 100vh; display: flex; background: linear-gradient(90deg, #F6ECE0 22%, #F6ECE0cc 46%, #F6ECE000 68%), url(/assets/fleurs/podcast.webp) right center / cover no-repeat #F6ECE0; }
+  .page { max-width: 620px; margin: auto var(--marge); padding: 60px 0; }
+  .page .nom { display: inline-block; font-weight: 850; font-size: 27px; text-decoration: none; margin-bottom: 56px; }
+  .page .desc { margin: 24px 0 0; }
+  .page .en-ligne { max-width: 520px; }
+  .page .petit { margin-top: 18px; }
+  @media (max-width: 860px) { body { background: url(/assets/fleurs/podcast-m.webp) center bottom / auto 300px no-repeat #F6ECE0; } .page { margin: 0 22px; padding: 28px 0 330px; } }
 </style>
 </head>
 <body>
 
 <div class="page">
-  <a href="/"><img class="logo" src="/assets/logo-angelique-2026e.webp" alt="Angélique Robin"></a>
+  <a class="nom f" href="/">Angélique Robin</a>
 
-  <div class="kicker">Newsletter</div>
+  <div class="note"><span class="ecrit" style="--i:url(/assets/ecriture/newsletter.webp);--l:5.415em">Newsletter</span></div>
 
-  <h1 class="title">Le Café <em>du Dimanche</em></h1>
+  <h1>Le Café <em>du Dimanche</em></h1>
 
   <p class="desc">
     Chaque dimanche, une réflexion qui fait du bien.<br>
@@ -165,19 +46,19 @@
     Juste un moment pour toi, avec une idée qui ouvre.
   </p>
 
-  <form id="newsletter-form" class="form-wrap">
-    <input id="newsletter-email" name="email" type="email" required placeholder="Ton adresse email">
-    <button type="submit">Je m'inscris</button>
+  <form id="newsletter-form" class="en-ligne">
+    <input id="newsletter-email" name="email" type="email" required class="champ" aria-label="Ton adresse email" placeholder="Ton adresse email">
+    <button type="submit" class="btn">Je m'inscris</button>
   </form>
 
-  <p id="newsletter-success" class="success" style="display: none;">
+  <p id="newsletter-success" class="precision suite" style="display: none;">
     C'est fait ! Tu recevras le prochain Café du dimanche dans ta boîte mail.
   </p>
-  <p id="newsletter-error" class="error" style="display: none;"></p>
+  <p id="newsletter-error" class="suite" style="display: none;"></p>
 
-  <p class="note">Gratuit, chaque dimanche. Désinscription en un clic.</p>
+  <p class="petit">Gratuit, chaque dimanche. Désinscription en un clic.</p>
 
-  <a class="back" href="/">angeliquerobin.com</a>
+  <a class="lien" href="/">angeliquerobin.com</a>
 </div>
 
 <script src="lumail-forms.js"></script>

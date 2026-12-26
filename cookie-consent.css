@@ -4,17 +4,17 @@
   left: 0;
   right: 0;
   z-index: 9999;
-  background: #F0ECE2;
-  border-top: 1px solid #899273;
+  background: #F6ECE0;
+  border-top: 2px solid #C39BD3;
   padding: 1rem 1.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 1.5rem;
   flex-wrap: wrap;
-  font-family: 'Anonymous Pro', monospace;
+  font-family: Poppins, system-ui, sans-serif;
   font-size: 0.875rem;
-  color: #212B13;
+  color: #3E144D;
 }
 #cookie-banner p {
   margin: 0;
@@ -27,12 +27,12 @@
   flex-shrink: 0;
 }
 #cb-accept {
-  background: #BAAFDE;
-  color: #FBF1BC;
-  font-weight: 700;
+  background: #C39BD3;
+  color: #3E144D;
+  font-weight: 600;
   border: none;
   padding: 0.5rem 1.25rem;
-  border-radius: 0;
+  border-radius: 99px;
   font-family: inherit;
   font-size: 0.875rem;
   cursor: pointer;
@@ -40,13 +40,13 @@
 #cb-accept:hover { opacity: 0.85; }
 #cb-refuse {
   background: transparent;
-  color: #3A4D22;
+  color: #3E144D;
   border: none;
   text-decoration: underline;
   padding: 0.5rem 1.25rem;
-  border-radius: 0;
+  border-radius: 99px;
   font-family: inherit;
   font-size: 0.875rem;
   cursor: pointer;
 }
-#cb-refuse:hover { color: #212B13; }
+#cb-refuse:hover { color: #3E144D; }
