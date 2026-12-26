@@ -61,6 +61,7 @@ const MIME = {
   '.gif': 'image/gif',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.pdf': 'application/pdf',
   '.woff': 'font/woff',
   '.woff2': 'font/woff2',
 };
@@ -374,6 +375,8 @@ async function handleDemoDesinscription(req, res) {
 }
 
 const NESTED_ROUTES = {
+  // Adresse du QR code distribué en atelier : ne pas la changer.
+  '/cartographie-express': '/uploads/cartographie-express.pdf',
 };
 
 function resolveCleanUrl(pathname) {
