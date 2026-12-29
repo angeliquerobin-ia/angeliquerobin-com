@@ -419,6 +419,13 @@ const MOVED_PATHS = {
   '/accueil': '/',
 };
 
+// Adresses courtes imprimées dans un support (PDF, affiche). Renvoi 302, jamais gardé en mémoire
+// par le navigateur : la campagne se change ici à chaque lancement, sans refaire le support.
+const SHORT_LINKS = {
+  // PDF « Cartographie express », donné à l'atelier.
+  '/academie-atelier': '/cleobule-academie?utm_source=atelier&utm_campaign=cleobule_academie_2027_01&utm_content=cartographie_express',
+};
+
 // Trailing slash → strip it (/lotus-coaching-personnel/ → /lotus-coaching-personnel),
 // puis renvoi des pages renommées, en un seul saut.
 function redirectOldUrl(pathname) {
@@ -440,6 +447,12 @@ function serveStatic(req, res, pathname) {
   }
 
   const redirect = redirectOldUrl(pathname);
+  const court = SHORT_LINKS[pathname.replace(/\/+$/, '')];
+  if (court) {
+    res.writeHead(302, { Location: court, 'Cache-Control': 'no-store' });
+    res.end();
+    return;
+  }
   if (redirect) {
     const qs = req.url.includes('?') ? req.url.slice(req.url.indexOf('?')) : '';
     res.writeHead(301, { Location: redirect + qs });
