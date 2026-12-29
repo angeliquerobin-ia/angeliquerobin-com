@@ -449,7 +449,7 @@ function serveStatic(req, res, pathname) {
   const redirect = redirectOldUrl(pathname);
   const court = SHORT_LINKS[pathname.replace(/\/+$/, '')];
   if (court) {
-    res.writeHead(302, { Location: court, 'Cache-Control': 'no-store' });
+    res.writeHead(302, { Location: court, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' });
     res.end();
     return;
   }

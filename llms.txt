@@ -43,10 +43,12 @@
 
 ### Cléobule Académie — Formation IA pour coachs et thérapeutes
 - **URL** : https://www.angeliquerobin.com/cleobule-academie
-- **Format** : en petit groupe, pendant deux mois
-- **Contenu** : second cerveau, agents et automatisations, système de communication sur mesure, l'application Cléobule, site web ou landing pages avec l'IA
-- **Tarif** : prix de lancement 990 € au lieu de 1 490 €
-- **Prochaine session** : démarrage le 9 février 2027
+- **Pour qui** : coachs, thérapeutes, praticiennes de l'accompagnement et solopreneuses, sans compétence technique
+- **Format** : en petit groupe de 8 personnes au maximum, pendant deux mois, avec 8 modules et deux ateliers d'une heure en direct chaque semaine
+- **Contenu** : Claude, second cerveau, système de marque, création de contenu, agents, suivi des clientes, Claude Code, l'application Cléobule incluse
+- **Tarif** : prix de lancement 990 € au lieu de 1 490 €, le tarif dès la promo suivante ; 1 190 € avec deux coachings individuels ; paiement possible en deux ou trois fois
+- **Prochaine session** : le 9 février 2027
+- **Pour commencer** : audit offert de 15 minutes, https://audit.angeliquerobin.com/
 
 ### Cléobule — L'application des coachs
 - **URL** : https://www.angeliquerobin.com/cleobule
