@@ -232,7 +232,7 @@
 .conditions{margin-top:24px;grid-template-columns:1fr 1fr;margin-bottom:0}.conditions>div{padding:40px 44px}.cases.conditions{border-color:var(--lilas);background:var(--lilas);font-size:17px}
 /* Questions */
 .faqs{margin-top:44px;display:grid;gap:14px;max-width:none!important}
-.faqs .faq,.faqs .faq:last-of-type{border:0;border-radius:12px;padding:22px 30px;background:var(--beige);color:var(--prune)}.faqs .faq[open] summary{color:var(--cobalt)}.faqs summary:focus-visible{outline-color:var(--beurre)!important}
+.faqs .faq,.faqs .faq:last-of-type{border:0;border-radius:12px;padding:22px 30px;background:var(--lilas);color:var(--prune)}.faqs .faq[open] summary{color:var(--cobalt)}
 /* Dernière invitation, collée à la barre du bas */
 .fin-page{margin-top:0}
 .dernier{border-radius:16px;padding:84px 64px;min-height:560px;display:flex;align-items:center;background:linear-gradient(90deg,#2447A0 38%,#2447A0cc 50%,#2447A000 66%),var(--fleurs) right center/cover no-repeat,var(--cobalt)}
@@ -241,7 +241,7 @@
 .lilas .cobalt .btn{background:var(--lilas);border-color:var(--lilas);color:var(--cobalt)}.lilas .cobalt .btn:hover{background:var(--beurre);border-color:var(--beurre)}
 .enc.clair{background:var(--beige);color:var(--prune)}.lilas .clair h3,.lilas .cases h3{color:var(--cobalt);font-weight:600}
 .lilas .cases.conditions{border-color:var(--beige)}
-.questions-enc{padding:72px 64px}.questions-enc h2 em{color:inherit}
+
 @media(max-width:1080px){.etapes{grid-template-columns:1fr;gap:20px;padding:36px 32px}.etapes li,.etapes li:first-child{padding:0 0 20px;border:0;border-bottom:2px solid var(--lilas);display:grid;grid-template-columns:60px 1fr}.etapes li:last-child{border:0;padding-bottom:0}.etapes li::before{grid-row:1/3}.cases{grid-template-columns:1fr 1fr}.quatre{grid-template-columns:1fr 1fr;grid-template-rows:none;row-gap:44px}.mod:nth-child(odd){padding-left:0;border:0}.mod:nth-child(even){padding-right:0}.studio{grid-template-columns:1fr;gap:40px}.panneau>div:first-child{padding:44px 34px}.panneau .lignes{padding:24px 34px}.moi>div{padding:44px 38px}}
 @media(max-width:860px){.boutons .btn,.formules .btn,.centre-btn .btn{width:100%}.boutons .btn+.note{margin-top:8px}
 .bande{margin-top:84px;padding-top:72px;padding-bottom:72px}.bande+section:not(.bande){padding-top:84px}
@@ -256,7 +256,7 @@
 .panneau{grid-template-columns:1fr}.panneau>div:first-child{min-height:0;padding:36px 26px}.panneau .lignes{padding:16px 26px}.panneau .etoile{display:none}
 .souffle{margin-top:84px;padding:76px 22px 330px;background:linear-gradient(#2447A0,#2447A000) left bottom 250px/100% 110px no-repeat,var(--fleurs-m) center bottom/auto 360px no-repeat,var(--cobalt)}
 .moi{grid-template-columns:1fr}.enc.moi{padding:0}.moi img{aspect-ratio:1;height:auto;min-height:0;object-position:center 20%}.moi>div{padding:36px 26px}
-.panneau .note{font-size:25px}.faqs .faq,.faqs .faq:last-of-type{padding:20px 22px}.dernier{padding:36px 26px 330px;min-height:0;background:linear-gradient(#2447A0,#2447A000) left bottom 240px/100% 70px no-repeat,var(--fleurs-m) center bottom/auto 310px no-repeat,var(--cobalt)}.questions-enc{padding:40px 18px 18px}.questions-enc h2{padding:0 8px}.faqs{margin-top:28px}}
+.panneau .note{font-size:25px}.faqs .faq,.faqs .faq:last-of-type{padding:20px 22px}.dernier{padding:36px 26px 330px;min-height:0;background:linear-gradient(#2447A0,#2447A000) left bottom 240px/100% 70px no-repeat,var(--fleurs-m) center bottom/auto 310px no-repeat,var(--cobalt)}.faqs{margin-top:28px}}
 @media(max-width:560px){.cases{grid-template-columns:1fr}.cases>div{padding:24px 26px}}
 @media(max-width:1080px){.chezmoi .scenes.cases{grid-template-columns:1fr 1fr}.quatre-r{grid-template-columns:1fr 1fr;row-gap:24px}.quatre-r p:nth-child(odd){padding-left:0;border:0}}
 @media(max-width:860px){.chezmoi{padding:36px 18px 18px}.chezmoi>h2,.chezmoi .intro{padding:0 8px}.chezmoi .intro{font-size:18px;margin:14px 0 24px}.chezmoi .scenes.cases{gap:12px}.chezmoi .scenes.cases>div{padding:24px 22px}.deuxmois{margin-top:14px;padding:34px 26px}}
@@ -409,7 +409,7 @@
   <div><h3>Dans ton contrat</h3><p>Les montants et les dates de paiement sont écrits dans ton contrat, avant que tu signes, avec les conditions générales de vente. TVA non applicable.</p><p>L’horaire des ateliers se choisit avec le groupe, par sondage. La session démarre à partir de 6 inscrites. Si nous ne sommes pas encore assez nombreuses, je te propose une nouvelle date.</p></div></div>
 </section>
 <section>
-  <div class="enc cobalt questions-enc"><h2>Tes <em>questions</em></h2>
+  <div class="questions-enc"><h2>Tes <em>questions</em></h2>
   <div class="faqs"><details class="faq" open><summary>Je ne suis pas du tout technique, est-ce que c’est pour moi&nbsp;?</summary><p>C’est le point de départ prévu. Chaque installation est faite avec toi, en atelier puis en tutoriel PDF, écran par écran, sur ton activité à toi.</p></details>
 <details class="faq"><summary>J’ai déjà payé des formations que je n’ai jamais finies.</summary><p>Je comprends que tu te méfies. Ici, tu as rendez-vous chaque semaine avec un petit groupe et tu repars de chaque module avec quelque chose d’installé. Si tu t’arrêtes quand même, tu ne paies que les modules commencés.</p></details>
 <details class="faq"><summary>Est-ce que mes contenus auront l’air écrits par une machine&nbsp;?</summary><p>C’est ce qu’on travaille aux semaines 2 à 4, à partir de tes propres textes et de tes expressions. Et rien ne se publie sans ta relecture.</p></details>
