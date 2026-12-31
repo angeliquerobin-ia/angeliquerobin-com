@@ -334,3 +334,10 @@ header nav > div > .navlink { padding: 8px 0; }
 /* Ouverture avec photo (accueil, 31/12/2026) */
 .ouverture { padding-top: 150px; }
 @media (max-width: 860px) { .ouverture { padding-top: 118px; } }
+
+/* Logo Lotus (31/12/2026) : prune sur fond clair, beurre sur cobalt */
+.nom.logo { display: block; line-height: 0; }
+.nom.logo img { display: block; height: 96px; width: auto; }
+footer .nom.logo img { height: 96px; }
+body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/logo-lotus-beurre.webp); }
+@media (max-width: 860px) { header .nom.logo img { height: 58px; } }
