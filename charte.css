@@ -1,8 +1,8 @@
 /* Design system global d'Angélique Robin. Feuille commune à toutes les pages.
    Cinq couleurs, aucune autre : cobalt, beige, beurre, lilas, prune. */
 
-@font-face { font-family: Fraunces; src: url(/assets/fonts/fraunces.woff2) format("woff2"); font-weight: 600 850; font-display: swap; }
-@font-face { font-family: Fraunces; src: url(/assets/fonts/fraunces-italique.woff2) format("woff2"); font-weight: 600 850; font-style: italic; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url(/assets/fonts/playfair-display.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url(/assets/fonts/playfair-display-italique.woff2) format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
 @font-face { font-family: Poppins; src: url(/assets/fonts/poppins-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: Poppins; src: url(/assets/fonts/poppins-600.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
 /* Police achetée : le fichier ne doit pas être dans un dépôt public. */
@@ -13,7 +13,7 @@
   --beurre: #FBF1BC;  /* titres sur cobalt et sur lilas, jamais sur beige */
   --lilas: #C39BD3;   /* boutons, encarts */
   --prune: #3E144D;   /* texte */
-  --titre: Fraunces, Georgia, serif;
+  --titre: "Playfair Display", Georgia, serif;
   --texte: Poppins, system-ui, sans-serif;
   --marge: max(32px, calc((100vw - 1180px) / 2));
 }
@@ -30,7 +30,7 @@ ul { margin: 0; padding-left: 22px; }
 li { margin: 10px 0; }
 li::marker { color: var(--cobalt); }
 
-/* Titres : Fraunces moyenne, un passage en italique cobalt */
+/* Titres : Playfair Display 600, un passage en italique cobalt */
 h1, h2, h3, .f { font-family: var(--titre); font-weight: 600; letter-spacing: -.018em; line-height: 1.06; margin: 0; text-wrap: balance; }
 h1 { font-size: clamp(46px, 6vw, 84px); color: var(--cobalt); }
 h2 { font-size: clamp(36px, 4vw, 56px); }
@@ -55,7 +55,7 @@ h2 em { color: var(--cobalt); }
 /* En-tête, posé sur les fleurs */
 header:has(> nav) { position: absolute; z-index: 20; left: 0; right: 0; top: 0; }
 header nav { max-width: 1244px; margin: auto; padding: 26px 32px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-header .nom { font-family: var(--titre); font-weight: 850; font-size: 27px; letter-spacing: -.018em; text-decoration: none; white-space: nowrap; color: var(--prune); }
+header .nom { font-family: var(--titre); font-weight: 700; font-size: 27px; letter-spacing: -.018em; text-decoration: none; white-space: nowrap; color: var(--prune); }
 header nav > div { display: flex; align-items: center; gap: 26px; }
 .navlink { font-weight: 600; font-size: 15.5px; text-decoration: none; }
 .navlink:hover, .navlink[aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -209,7 +209,7 @@ section { padding: 120px var(--marge) 0; }
 /* Barre du bas */
 footer { background: var(--cobalt); color: var(--beurre); margin-top: 130px; padding: 72px var(--marge) 36px; font-size: 16px; }
 footer .haut { display: grid; grid-template-columns: 1.2fr .9fr .8fr 1.1fr; gap: 48px; }
-footer .nom { font-family: var(--titre); font-weight: 850; font-size: 30px; letter-spacing: -.018em; line-height: 1.1; margin-bottom: 14px; }
+footer .nom { font-family: var(--titre); font-weight: 700; font-size: 30px; letter-spacing: -.018em; line-height: 1.1; margin-bottom: 14px; }
 footer .haut > div { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
 footer .haut p { margin: 0; max-width: 17rem; }
 footer .col { font-weight: 600; margin-bottom: 6px !important; }
