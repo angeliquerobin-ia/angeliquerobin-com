@@ -357,3 +357,20 @@ body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/logo-lotus-b
 .ouverture { padding-top: 190px; }
 .ouverture .mention-texte { font-family: var(--titre); font-style: italic; font-size: 19px; color: #2447A0; margin-bottom: 14px; }
 @media (max-width: 860px) { .ouverture { padding-top: 140px; } }
+
+/* Aperçu 31/12 : haut de page aligné sur la photo */
+.ouverture .photo-duo { grid-template-columns: 1.1fr .9fr; align-items: stretch; }
+.ouverture .photo-duo > div:first-child { display: flex; flex-direction: column; justify-content: center; padding: 8px 0; }
+.ouverture .photo { height: 0; min-height: 100%; aspect-ratio: auto; object-fit: cover; }
+.ouverture h1 { font-size: clamp(40px, 4.4vw, 62px); line-height: 1.08; }
+.ouverture .mention-texte { font-size: 22px; }
+.ouverture .saisons { font-size: 19px; max-width: 580px; }
+@media (max-width: 860px) { .ouverture .photo { height: auto; min-height: 0; aspect-ratio: 4/5; } }
+/* Trois offres côte à côte */
+.trois-offres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 48px; }
+.carte-offre { border: 2px solid var(--cobalt); padding: 40px 34px; }
+.carte-offre > .f { font-size: 46px; line-height: 1; color: var(--lilas); margin-bottom: 18px; }
+.carte-offre h3 { font-size: clamp(26px, 2.2vw, 32px); margin-bottom: 6px; }
+.carte-offre .pour { font-weight: 600; margin: 0 0 16px; }
+.carte-offre p { font-size: 17px; }
+@media (max-width: 960px) { .trois-offres { grid-template-columns: 1fr; } }
