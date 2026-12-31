@@ -499,6 +499,15 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .imagine .tete-section { margin-left: auto; margin-right: auto; text-align: center; }
 .imagine .trio { gap: 24px; }
 .imagine .point.enc { border-top: 0; padding: 40px 34px; }
-.imagine .point.enc h3 { color: var(--beurre); margin-bottom: 14px; }
-.pourquoi .texte-duo { align-items: stretch; gap: 24px; }
-.resolutions { padding: 36px 40px; display: flex; flex-direction: column; justify-content: center; }
+.imagine .point.enc h3 { color: var(--cobalt); margin-bottom: 14px; }
+
+/* Lotus : section résolutions sur fond beige, une seule colonne (31/12/2026) */
+.pourquoi-col { max-width: 760px; margin: 0 auto; }
+.pourquoi-col .obstacles { padding: 0; margin-top: 36px; }
+.pourquoi-col .obstacles li { border-top-color: var(--lilas); }
+.pourquoi-col .obstacles .f { color: var(--lilas); }
+
+/* Lotus : méthode dans un encart lilas (31/12/2026) */
+.methode .marche { border-top-color: var(--beurre); }
+.methode .marche > .f { color: var(--cobalt); }
+.methode .tete-section { margin-bottom: 36px; }
