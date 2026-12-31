@@ -43,7 +43,7 @@ h2 em { color: var(--cobalt); }
 
 /* Boutons */
 .btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1.25 var(--texte); padding: 18px 32px; border-radius: 99px; border: 2px solid var(--lilas); background: var(--lilas); color: var(--prune); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
-.btn:hover { background: var(--prune); border-color: var(--prune); color: var(--beurre); }
+.btn:hover { background: var(--cobalt); border-color: var(--cobalt); color: var(--beurre); }
 .cobalt .btn:hover, .nuit .btn:hover, footer .btn:hover { background: var(--beurre); border-color: var(--beurre); color: var(--prune); }
 .lilas .btn { background: var(--prune); border-color: var(--prune); color: var(--beurre); }
 .lilas .btn:hover { background: var(--cobalt); border-color: var(--cobalt); }
