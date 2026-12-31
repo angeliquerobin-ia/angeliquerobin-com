@@ -500,3 +500,5 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .imagine .trio { gap: 24px; }
 .imagine .point.enc { border-top: 0; padding: 40px 34px; }
 .imagine .point.enc h3 { color: var(--beurre); margin-bottom: 14px; }
+.pourquoi .texte-duo { align-items: stretch; gap: 24px; }
+.resolutions { padding: 36px 40px; display: flex; flex-direction: column; justify-content: center; }
