@@ -42,7 +42,7 @@ h2 em { color: var(--cobalt); }
 .petit { font-size: 15px; }
 
 /* Boutons */
-.btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1.25 var(--texte); padding: 18px 32px; border-radius: 99px; border: 2px solid var(--lilas); background: var(--lilas); color: var(--cobalt); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1.25 var(--texte); padding: 18px 32px; border-radius: 99px; border: 2px solid var(--lilas); background: var(--lilas); color: var(--prune); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
 .btn:hover { background: var(--cobalt); border-color: var(--cobalt); color: var(--beurre); }
 .cobalt .btn:hover, .nuit .btn:hover, footer .btn:hover { background: var(--beurre); border-color: var(--beurre); color: var(--prune); }
 .lilas .btn { background: var(--prune); border-color: var(--prune); color: var(--beurre); }
@@ -481,7 +481,6 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .engagement h3 { font-size: clamp(28px, 2.6vw, 36px); color: var(--prune); margin-bottom: 16px; }
 .engagement h3 em { color: var(--cobalt); }
 
-/* Boutons lilas : texte cobalt (31/12/2026) */
 /* Lotus : prix aéré, diagnostic et calendrier dans un seul encart (31/12/2026) */
 .texte-duo .centre .prix + p { margin-top: 22px; }
 .resa-unie { border: 2px solid var(--lilas); border-radius: 16px; overflow: hidden; padding-bottom: 24px; background: var(--beige); }
@@ -489,3 +488,9 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .resa-unie .cal-embed { box-shadow: none; margin: 0 auto; width: calc(100% - 80px); border-radius: 12px; }
 @media (max-width: 860px) { .resa-unie { padding-bottom: 20px; } .resa-unie .cal-embed { width: calc(100% - 24px); } }
 .resa-unie .cal-embed { min-height: 0; }
+
+/* Lotus : « Ton projet t’appelle », titre centré au-dessus du texte (31/12/2026) */
+.titre-haut h2 { text-align: center; max-width: 820px; margin: 0 auto 36px; }
+.titre-haut > div { max-width: 760px; margin: 0 auto; }
+.engagement-enc h2 { max-width: 540px; }
+.engagement-enc p { max-width: 520px; }
