@@ -458,3 +458,8 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 @media (max-width: 860px) { .cartes.c2, .cartes.c3, .cartes.c4 { grid-template-columns: 1fr; } .pour-moi .deux-col { columns: 1; } }
 .lilas.carte-pt h3, .pour-moi h2, .pour-moi h2 em { color: var(--cobalt); }
 .filet.carte-pt .f { color: var(--lilas); }
+
+/* Qui suis-je : phrase d'accueil sur fond beige, filet lilas (31/12/2026) */
+.accueil-ici { margin-top: 24px; text-align: center; }
+.accueil-ici .phrase { max-width: 820px; margin: auto; }
+.cta-lotus > p:not(.note) { max-width: 440px; margin-top: 18px; }
