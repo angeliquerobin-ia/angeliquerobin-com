@@ -494,3 +494,9 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .titre-haut > div { max-width: 760px; margin: 0 auto; }
 .engagement-enc h2 { max-width: 540px; }
 .engagement-enc p { max-width: 520px; }
+
+/* Lotus : « Imagine si ton projet… » centré, trois encarts lilas (31/12/2026) */
+.imagine .tete-section { margin-left: auto; margin-right: auto; text-align: center; }
+.imagine .trio { gap: 24px; }
+.imagine .point.enc { border-top: 0; padding: 40px 34px; }
+.imagine .point.enc h3 { color: var(--beurre); margin-bottom: 14px; }
