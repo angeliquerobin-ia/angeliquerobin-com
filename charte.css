@@ -511,3 +511,7 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .methode .marche { border-top-color: var(--beurre); }
 .methode .marche > .f { color: var(--cobalt); }
 .methode .tete-section { margin-bottom: 36px; }
+.titre-haut .phrase.suite { text-align: center; }
+.methode .note { color: var(--cobalt); }
+.methode .btn { background: var(--cobalt); border-color: var(--cobalt); color: var(--beurre); }
+.methode .btn:hover { background: var(--prune); border-color: var(--prune); }
