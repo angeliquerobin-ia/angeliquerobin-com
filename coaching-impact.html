@@ -62,7 +62,7 @@
 <body>
 <x-dc>
 <helmet>
-  <link rel="stylesheet" href="/charte.css?v=20261231z">
+  <link rel="stylesheet" href="/charte.css?v=20261231zb">
   <script type="text/javascript">
     (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
     Cal("init", "coaching-impact", {origin:"https://app.cal.com"});
@@ -98,17 +98,17 @@
     </nav>
   </header>
 
-<section class="bandeau" style="--fleurs: url(/assets/fleurs/impact.webp); --fleurs-m: url(/assets/fleurs/impact-m.webp);">
+<section class="bandeau impact-haut" style="--fleurs: url(/assets/fleurs/impact.webp); --fleurs-m: url(/assets/fleurs/impact-m.webp);">
   <div>
     <p class="note"><span class="ecrit" style="--i:url(/assets/ecriture/le-coaching-dimpact.webp);--l:10.838em">Le coaching d’impact</span></p>
     <h1 class="moyen">Une séance = une problématique<br/>= <em>un déblocage.</em></h1>
 <p>Tu dois prendre une décision et tu tournes en rond. Une peur te freine. Tu es bloqué·e à un endroit dans ta vie ou ton entreprise.</p>
 <p>Tu sais d'où ça vient, ou pas. Dans tous les cas, tu sens que tu as besoin d'aide pour recommencer à avancer.</p>
-    <div class="boutons"><a class="btn" href="#reservation" onclick="scrollToReservation(event)">Réserver ma séance · 90 €</a></div>
+    <div class="boutons"><a class="btn" href="#reservation" onclick="scrollToReservation(event)">Réserver ma séance · 130 €</a></div>
   </div>
 </section>
-<section>
-  <div class="enc grand cobalt texte-duo egal">
+<section class="apres-bandeau">
+  <div class="enc grand cobalt impact-dedie">
     <p class="phrase">Le coaching d'impact, c'est <strong>1 h en visio</strong> entièrement dédiée à ta situation.</p>
     <p>Nous plongeons au coeur du sujet, et tu repars avec de la clarté, un vrai <strong>shift intérieur</strong> et un élan neuf.</p>
   </div>
@@ -136,9 +136,9 @@
   </div>
 </section>
 <section id="reservation">
-  <div class="enc grand filet texte-duo egal milieu">
+  <div class="enc grand lilas texte-duo egal milieu prix-lilas">
     <div><p class="note"><span class="ecrit" style="--i:url(/assets/ecriture/ta-seance-dimpact.webp);--l:9.7em">Ta séance d’impact</span></p><h2>Prêt·e à passer <em>à l'action</em> ?</h2><p class="suite">Prendre la décision de te faire accompagner, c'est déjà une victoire vers la résolution de ta problématique. C'est poser un regard neuf qui aide à prendre de la hauteur et voir dans tes angles morts.</p></div>
-    <div><div class="prix">130&nbsp;€</div><p class="precision">Séance unique</p><ul>
+    <div class="prix-impact"><div class="prix">130&nbsp;€</div><p class="precision">Séance unique</p><ul>
 <li>1 h de coaching en visio</li>
 <li>Centré sur un sujet précis</li>
 <li>Sans engagement, sans suite obligatoire</li>
@@ -147,8 +147,10 @@
   </div>
 </section>
 <section>
+ <div class="resa-impact">
   <div class="tete-section"><p class="note"><span class="ecrit" style="--i:url(/assets/ecriture/choisir-un-creneau.webp);--l:9.2em">Choisir un créneau</span></p><h2>Réservation et paiement sécurisé <em>sur ce calendrier</em></h2></div>
   <div class="cal-embed" id="my-cal-inline-coaching-impact"></div>
+ </div>
 </section>
 
   <footer>

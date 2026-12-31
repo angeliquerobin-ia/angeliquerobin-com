@@ -516,3 +516,20 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .methode .btn { background: var(--cobalt); border-color: var(--cobalt); color: var(--beurre); }
 .methode .btn:hover { background: var(--prune); border-color: var(--prune); }
 .apres-bandeau { padding-top: 48px; }
+/* Coaching d’impact : prix aéré (31/12/2026) */
+.prix-impact .precision { margin-top: 26px; }
+.prix-impact ul { margin-top: 26px; }
+
+/* Coaching d’impact : haut de page, encarts et réservation (31/12/2026) */
+.impact-haut { padding-top: 190px; }
+.impact-haut > div > .note { font-size: 30px; margin-bottom: 18px; }
+.impact-haut h1.moyen { font-size: clamp(34px, 3.8vw, 52px); }
+.impact-dedie { text-align: center; }
+.impact-dedie p { max-width: 760px; margin-left: auto; margin-right: auto; }
+.impact-dedie p + p { margin-top: 20px; }
+.prix-lilas .note { color: var(--cobalt); }
+.prix-lilas .prix { color: var(--prune); }
+.resa-impact { border: 2px solid var(--lilas); border-radius: 16px; padding: 56px 40px 32px; }
+.resa-impact .tete-section { margin-left: auto; margin-right: auto; text-align: center; margin-bottom: 32px; }
+.resa-impact .cal-embed { box-shadow: none; min-height: 0; }
+@media (max-width: 860px) { .impact-haut { padding-top: 130px; } .resa-impact { padding: 36px 12px 20px; } }
