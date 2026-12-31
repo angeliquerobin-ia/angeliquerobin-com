@@ -415,6 +415,8 @@ const MOVED_PATHS = {
   // Lotus Traversée retirée le 11/12/2026 : ses visiteurs arrivent sur Lotus.
   '/lotus-traversee': '/lotus-coaching-personnel',
   '/colette-ia': '/cleobule-academie',
+  // Ateliers Une vie plus grande retirés le 31/12/2026 : leurs visiteurs arrivent sur l'accueil.
+  '/ateliers': '/',
   // accueil.html est servie à la racine : /accueil serait un doublon de /.
   '/accueil': '/',
 };
