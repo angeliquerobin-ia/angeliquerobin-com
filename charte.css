@@ -374,3 +374,9 @@ body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/logo-lotus-b
 .carte-offre .pour { font-weight: 600; margin: 0 0 16px; }
 .carte-offre p { font-size: 17px; }
 @media (max-width: 960px) { .trois-offres { grid-template-columns: 1fr; } }
+
+/* Trois offres en encarts cobalt (31/12/2026) */
+.carte-offre { background: var(--cobalt); border-color: var(--cobalt); color: var(--beige); }
+.carte-offre h3 { color: var(--beurre); }
+.carte-offre > .f { color: var(--lilas); }
+.carte-offre .lien { color: var(--beurre); }
