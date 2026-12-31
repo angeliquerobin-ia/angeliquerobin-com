@@ -392,3 +392,39 @@ footer .nom.logo { color: var(--beurre); }
 body:has(.bandeau.nuit) header .nom.logo { color: var(--beurre); }
 body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/lotus-fleur-beurre.webp); }
 @media (max-width: 860px) { header .nom.logo img { height: 36px; } header .nom.logo span { font-size: 16px; } }
+
+/* Page de l'application Cléobule (31/12/2026) */
+.ouverture-appli { padding-top: 170px; }
+.ouverture-appli .visuel-appli { border-radius: 16px; max-height: 760px; width: 100%; object-fit: cover; object-position: top; }
+.ouverture-appli .mention-appli { margin-top: 18px; }
+.texte-calcul { max-width: 760px; margin-top: 40px; }
+.texte-calcul p + p { margin-top: 16px; }
+.texte-calcul .petit { font-size: 14px; }
+.sous-titre { margin: 64px 0 28px; }
+.enc.clair { background: var(--beige); color: var(--prune); }
+.formulaire-demo { max-width: 640px; margin: 40px auto 0; display: grid; gap: 18px; }
+.formulaire-demo > div { display: grid; gap: 6px; }
+.formulaire-demo label { font-weight: 600; font-size: 16px; }
+.formulaire-demo label:has(input[type=checkbox]) { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 14px; line-height: 1.5; }
+.formulaire-demo input[type=checkbox] { margin-top: 4px; flex: 0 0 auto; }
+.formulaire-demo button { justify-self: center; }
+.formulaire-demo > p { font-size: 14px; text-align: center; margin: 0; }
+.formulaire-demo div:has(#demo-site) { position: absolute; left: -9999px; }
+#demo-success { max-width: 640px; margin: 24px auto 0; text-align: center; }
+.cobalt .duo .enc.lilas h3 { color: var(--cobalt); }
+
+/* Accueil : cartes lilas et encadré Qui je suis (31/12/2026) */
+.carte-offre.lilas { background: var(--lilas); color: var(--beige); }
+.carte-offre.lilas h3, .carte-offre.lilas .f, .carte-offre.lilas .lien { color: var(--cobalt); }
+.carte-offre.lilas .precision { color: var(--prune); }
+.qui-accueil .encadre { display: inline-block; margin-top: 32px; padding: 28px 34px; }
+.qui-accueil .encadre .phrase { margin: 0; font-size: clamp(22px, 2vw, 27px); }
+
+/* Page podcast : boutons sur une ligne, haut de page aéré (31/12/2026) */
+.bandeau.bas.podcast-haut { padding-top: 230px; }
+.podcast-haut > div { max-width: none; }
+@media (min-width: 861px) { .podcast-haut .boutons { flex-wrap: nowrap; } .podcast-haut .btn { white-space: nowrap; } }
+
+/* Page blog : haut de page aéré, titre plus petit (31/12/2026) */
+.bandeau.bas.blog-haut { padding-top: 230px; }
+.blog-haut h1 { font-size: clamp(40px, 4.4vw, 62px); }
