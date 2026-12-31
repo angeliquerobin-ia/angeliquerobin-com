@@ -346,3 +346,14 @@ body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/logo-lotus-b
 .ouverture h1 { font-size: clamp(34px, 3.6vw, 50px); line-height: 1.1; }
 .ouverture .note { font-size: 26px; margin-bottom: 8px; }
 .ouverture .trois { font-size: clamp(18px, 1.5vw, 21px); margin-top: 22px; }
+
+/* Ouverture : phrase des saisons sous le titre, photo sur toute la hauteur (31/12/2026) */
+.ouverture .photo-duo { grid-template-columns: 1fr 1fr; gap: 64px; align-items: stretch; }
+.ouverture .photo { height: 100%; aspect-ratio: auto; min-height: 560px; object-position: 25% center; }
+.ouverture .saisons { margin-top: 26px; font-size: 17px; line-height: 1.7; max-width: 560px; }
+@media (max-width: 860px) { .ouverture .photo-duo { grid-template-columns: 1fr; gap: 32px; } .ouverture .photo { height: auto; min-height: 0; aspect-ratio: 4/5; } }
+
+/* Aperçu 31/12 : mention plus discrète, plus d'air sous le logo */
+.ouverture { padding-top: 190px; }
+.ouverture .mention-texte { font-family: var(--titre); font-style: italic; font-size: 19px; color: #2447A0; margin-bottom: 14px; }
+@media (max-width: 860px) { .ouverture { padding-top: 140px; } }
