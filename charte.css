@@ -457,3 +457,4 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 @media (max-width: 1100px) { .cartes.c4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) { .cartes.c2, .cartes.c3, .cartes.c4 { grid-template-columns: 1fr; } .pour-moi .deux-col { columns: 1; } }
 .lilas.carte-pt h3, .pour-moi h2, .pour-moi h2 em { color: var(--cobalt); }
+.filet.carte-pt .f { color: var(--lilas); }
