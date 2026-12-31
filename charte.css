@@ -528,7 +528,10 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .impact-dedie p { max-width: 760px; margin-left: auto; margin-right: auto; }
 .impact-dedie p + p { margin-top: 20px; }
 .prix-lilas .note { color: var(--cobalt); }
-.prix-lilas .prix { color: var(--prune); }
+.prix-lilas .prix { color: var(--cobalt); }
+.prix-lilas .precision { color: var(--beurre); font-size: 18px; }
+.prix-lilas ul { border-left: 2px solid var(--beurre); padding-left: 40px; }
+.prix-lilas li::marker { color: var(--cobalt); }
 .resa-impact { border: 2px solid var(--lilas); border-radius: 16px; padding: 56px 40px 32px; }
 .resa-impact .tete-section { margin-left: auto; margin-right: auto; text-align: center; margin-bottom: 32px; }
 .resa-impact .cal-embed { box-shadow: none; min-height: 0; }
