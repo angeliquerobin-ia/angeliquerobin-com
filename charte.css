@@ -330,3 +330,7 @@ header nav > div > .navlink { padding: 8px 0; }
 .logo-academie { display: block; width: 150px; height: auto; margin: 0 0 26px; }
 @media (max-width: 760px) { .logo-academie { width: 128px; margin-bottom: 20px; } }
 @media (min-width: 1000px) { .bandeau.nuit { position: relative; } .bandeau.nuit > div { position: static; } .logo-academie { position: absolute; z-index: 2; width: 190px; margin: 0; right: max(40px, calc(50% - 590px)); bottom: 64px; } }
+
+/* Ouverture avec photo (accueil, 31/12/2026) */
+.ouverture { padding-top: 150px; }
+@media (max-width: 860px) { .ouverture { padding-top: 118px; } }
