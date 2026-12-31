@@ -380,3 +380,15 @@ body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/logo-lotus-b
 .carte-offre h3 { color: var(--beurre); }
 .carte-offre > .f { color: var(--lilas); }
 .carte-offre .lien { color: var(--beurre); }
+
+/* Logo : lotus + nom en Playfair (31/12/2026) */
+.nom.logo { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; line-height: 1; text-decoration: none; color: var(--cobalt); }
+.nom.logo img { height: 56px; width: auto; }
+footer .nom.logo img { height: 60px; }
+.nom.logo span { font-family: var(--titre); font-weight: 500; font-size: 22px; letter-spacing: .02em; white-space: nowrap; }
+.nom.logo em { font-style: italic; }
+header .nom.logo { color: var(--cobalt); }
+footer .nom.logo { color: var(--beurre); }
+body:has(.bandeau.nuit) header .nom.logo { color: var(--beurre); }
+body:has(.bandeau.nuit) header .nom.logo img { content: url(/assets/lotus-fleur-beurre.webp); }
+@media (max-width: 860px) { header .nom.logo img { height: 36px; } header .nom.logo span { font-size: 16px; } }
