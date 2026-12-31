@@ -42,7 +42,7 @@ h2 em { color: var(--cobalt); }
 .petit { font-size: 15px; }
 
 /* Boutons */
-.btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1.25 var(--texte); padding: 18px 32px; border-radius: 99px; border: 2px solid var(--lilas); background: var(--lilas); color: var(--prune); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font: 600 17px/1.25 var(--texte); padding: 18px 32px; border-radius: 99px; border: 2px solid var(--lilas); background: var(--lilas); color: var(--cobalt); text-align: center; text-decoration: none; cursor: pointer; transition: background .2s, border-color .2s, color .2s; }
 .btn:hover { background: var(--cobalt); border-color: var(--cobalt); color: var(--beurre); }
 .cobalt .btn:hover, .nuit .btn:hover, footer .btn:hover { background: var(--beurre); border-color: var(--beurre); color: var(--prune); }
 .lilas .btn { background: var(--prune); border-color: var(--prune); color: var(--beurre); }
@@ -467,3 +467,25 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 /* Qui suis-je : note du haut un peu plus petite (31/12/2026) */
 .qui-haut > div > .note { font-size: 30px; }
 @media (max-width: 760px) { .qui-haut > div > .note { font-size: 27px; } }
+
+/* Lotus : section « Pourquoi certaines… », titre centré, colonnes équilibrées (31/12/2026) */
+.pourquoi .tete-section { margin-left: auto; margin-right: auto; text-align: center; }
+.pourquoi .texte-duo { align-items: center; }
+.obstacles { padding: 36px 40px; }
+.obstacles .intro-obs { font-weight: 600; margin: 0 0 6px; }
+.obstacles ol { list-style: none; margin: 0; padding: 0; }
+.obstacles li { display: grid; grid-template-columns: 46px 1fr; gap: 12px; align-items: baseline; padding: 14px 0 0; margin-top: 14px; border-top: 1.5px solid var(--beurre); font-size: 17px; line-height: 1.55; }
+.obstacles .f { font-size: 30px; color: var(--beurre); line-height: 1; }
+@media (max-width: 860px) { .obstacles { padding: 32px 24px; } }
+.engagement { max-width: 760px; margin: 64px auto 0; text-align: center; }
+.engagement h3 { font-size: clamp(28px, 2.6vw, 36px); color: var(--prune); margin-bottom: 16px; }
+.engagement h3 em { color: var(--cobalt); }
+
+/* Boutons lilas : texte cobalt (31/12/2026) */
+/* Lotus : prix aéré, diagnostic et calendrier dans un seul encart (31/12/2026) */
+.texte-duo .centre .prix + p { margin-top: 22px; }
+.resa-unie { border: 2px solid var(--lilas); border-radius: 16px; overflow: hidden; padding-bottom: 24px; background: var(--beige); }
+.resa-unie .fleuri { box-shadow: none; border-radius: 0; }
+.resa-unie .cal-embed { box-shadow: none; margin: 0 auto; width: calc(100% - 80px); border-radius: 12px; }
+@media (max-width: 860px) { .resa-unie { padding-bottom: 20px; } .resa-unie .cal-embed { width: calc(100% - 24px); } }
+.resa-unie .cal-embed { min-height: 0; }
