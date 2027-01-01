@@ -536,3 +536,12 @@ section:has(.tete-section.centree) > .boutons { justify-content: center; }
 .resa-impact .tete-section { margin-left: auto; margin-right: auto; text-align: center; margin-bottom: 32px; }
 .resa-impact .cal-embed { box-shadow: none; min-height: 0; }
 @media (max-width: 860px) { .impact-haut { padding-top: 130px; } .resa-impact { padding: 36px 12px 20px; } }
+
+/* Titres harmonisés sur le coaching d’impact ; manuscrits en prune, taille du haut de cette page (01/01/2027) */
+h1, h1.moyen, .tete h1, .appli h1, .ouverture h1, .blog-haut h1, .bandeau.nuit h1, .impact-haut h1.moyen { font-size: clamp(34px, 3.8vw, 52px); }
+.note, .marche .note, .boutons .note, .ouverture .note, .bandeau > div > .note, .qui-haut > div > .note, .bandeau.nuit > div > .note, .impact-haut > div > .note { font-size: 30px; }
+@media (max-width: 860px) { .note, .qui-haut > div > .note { font-size: 30px; } }
+.note, .lilas .note, .methode .note, .prix-lilas .note { color: #3E144D; } /* prune écrit en toutes lettres : la page Académie redéfinit --prune */
+/* sur fond cobalt, le prune ne se lit pas : manuscrits clairs gardés */
+.nuit .note, .cobalt .note, .bandeau.nuit > div > .note { color: var(--beige); }
+footer .col.reseaux { margin-top: 22px; }
