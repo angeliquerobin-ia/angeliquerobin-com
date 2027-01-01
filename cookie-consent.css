@@ -14,7 +14,7 @@
   flex-wrap: wrap;
   font-family: Poppins, system-ui, sans-serif;
   font-size: 0.875rem;
-  color: #3E144D;
+  color: #33241A;
 }
 #cookie-banner p {
   margin: 0;
@@ -28,7 +28,7 @@
 }
 #cb-accept {
   background: #C39BD3;
-  color: #3E144D;
+  color: #33241A;
   font-weight: 600;
   border: none;
   padding: 0.5rem 1.25rem;
@@ -40,7 +40,7 @@
 #cb-accept:hover { opacity: 0.85; }
 #cb-refuse {
   background: transparent;
-  color: #3E144D;
+  color: #33241A;
   border: none;
   text-decoration: underline;
   padding: 0.5rem 1.25rem;
@@ -49,4 +49,4 @@
   font-size: 0.875rem;
   cursor: pointer;
 }
-#cb-refuse:hover { color: #3E144D; }
+#cb-refuse:hover { color: #33241A; }
